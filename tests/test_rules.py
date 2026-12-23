@@ -97,7 +97,9 @@ class ReleaseTests(unittest.TestCase):
                     self.assertNotEqual(restored, before)
                     self.assertEqual(git("show", restored + ":geo/sample"), "restored")
                     self.assertEqual(git("show", restored + ":.paused"), "release")
-                    run("build")
+                    with patch("builtins.print") as notice:
+                        run("build")
+                        notice.assert_called_once()
                     self.assertEqual(head(), restored)
                     run("resume")
                     self.assertNotIn(".paused", git("ls-tree", "--name-only", head()))
