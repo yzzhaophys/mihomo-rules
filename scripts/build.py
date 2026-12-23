@@ -8,7 +8,8 @@ import argparse, json, os, re, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 import yaml
 
-UPSTREAM_URL = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/{tree}/{kind}/{name}.list"  # tree: geo，或 geo-lite（lite: true）
+UPSTREAM_REV = os.environ.get("UPSTREAM_REV", "meta")
+UPSTREAM_URL = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/" + UPSTREAM_REV + "/{tree}/{kind}/{name}.list"  # tree: geo，或 geo-lite（lite: true）
 KINDS = {"geosite": "domain", "geoip": "ipcidr"}
 LSRULES = {"anthropic": "Anthropic 拦截"}  # 这些规则另出一份 Little Snitch 订阅（lsrules/<名>.lsrules，所有进程优先拒绝）  # 目录名 → mihomo convert-ruleset 的类型
 ENTRY = re.compile(r"^\s*-\s*['\"]?([^'\"#\s]+)['\"]?")  # 规则文件里的一条

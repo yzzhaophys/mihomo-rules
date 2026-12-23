@@ -2,14 +2,44 @@
 
 适用于 mihomo（Clash Meta）的规则集。以 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 为上游，每日同步并叠加本仓库的增补与删减，编译为 mrs 格式发布。每日北京时间 7:30 更新。
 
+## 自动维护
+
+- [build](https://github.com/yzzhaophys/mihomo-rules/actions/workflows/build.yml) 计划每天北京时间 07:30 执行，可在 main 手动触发。
+  构建固定本次 MetaCubeX 提交，另行转发的外部规则按 sources.yaml 下载。
+  保留条数缩减和冲突检查，再用 Mihomo 解码全部 MRS 并核对配置仓库 main 的
+  home.yaml 对本仓库的引用。任一检查或备份失败时停止发布。
+- [Check upstream](https://github.com/yzzhaophys/mihomo-rules/actions/workflows/check-upstream.yml) 每周一北京时间 09:00
+  比较原作者 uhovohu/mihomo-rules 的 main。在同一条 Issue 报告未合并提交，
+  不自动合并。建议使用保留历史的合并方式，挑选提交或压缩合并可能仍显示未合并。
+  如需邮件提醒，请订阅仓库 Issues 及 Actions 失败通知。
+- [配置仓库检查](https://github.com/yzzhaophys/clash-config-public/actions/workflows/validate-rules.yml)
+  每天北京时间 09:30 另行检查全部已启用的远端规则。
+
+## 备份和恢复
+
+发布前上传 [Releases](https://github.com/yzzhaophys/mihomo-rules/releases) 中的预发布附件 `rules.tar.gz`，回读核验后才更新 meta。
+附件含 geo、lsrules、manifest.json 和 SHA256SUMS。以附件为准，GitHub 自动生成的
+Source code 是编译脚本源码。发布失败也可能留下已验证的候选备份，请核对 Actions 结果。
+成功发布后保留 UTC 最近 7 个有备份的日期、4 个自然周、3 个自然月各自最后一份的并集。
+**修改 Release 标题使其与标签不同即可长期保留**，不要改标签或正文校验值。
+清理只处理本流程生成且未保护的预发布及对应标签。清理失败不撤销已完成的发布。
+
+1. 打开 [Rollback rules](https://github.com/yzzhaophys/mihomo-rules/actions/workflows/rollback.yml)，在 main 选择 Run workflow，
+   填写完整的 `rules-日期-运行编号-尝试编号` 标签。先用默认的 `verify` 校验，不更改线上分支。
+2. 确认后改用 `restore`，默认勾选 pause。恢复时会再次检验摘要、完整文件清单、
+   MRS 解码及当前配置需要的文件。成功后手动刷新客户端规则或等待客户端自动更新。
+3. 暂停标记保存在 meta 的 `.paused` 文件中。定时和手动 build 都会跳过发布。
+   需要恢复时选 `resume`，标签留空。它只解除暂停并保留当前规则，随后可手动运行 build。
+   若旧版缺少当前配置要求的规则，请选择兼容备份。
+
 ## 规则集地址
 
 规则集发布于 `meta` 分支：
 
 | 类型 | 地址 | behavior |
 |---|---|---|
-| 域名 | `https://raw.githubusercontent.com/uhovohu/mihomo-rules/meta/geo/geosite/<名称>.mrs` | `domain` |
-| IP | `https://raw.githubusercontent.com/uhovohu/mihomo-rules/meta/geo/geoip/<名称>.mrs` | `ipcidr` |
+| 域名 | `https://raw.githubusercontent.com/yzzhaophys/mihomo-rules/meta/geo/geosite/<名称>.mrs` | `domain` |
+| IP | `https://raw.githubusercontent.com/yzzhaophys/mihomo-rules/meta/geo/geoip/<名称>.mrs` | `ipcidr` |
 
 每个规则集另附同名 `.yaml` 文本版本，文件头注明其构成（上游来源、扣除项与增补项）。
 
@@ -21,7 +51,7 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: https://raw.githubusercontent.com/uhovohu/mihomo-rules/meta/geo/geosite/google.mrs
+    url: https://raw.githubusercontent.com/yzzhaophys/mihomo-rules/meta/geo/geosite/google.mrs
     interval: 86400
 ```
 

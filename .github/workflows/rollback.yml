@@ -1,0 +1,44 @@
+name: Rollback rules
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        options: [verify, restore, resume]
+        default: verify
+        required: true
+        description: Verify only, restore a release, or resume publication
+      tag:
+        description: Exact rules release tag (except resume)
+        type: string
+      pause:
+        description: Pause scheduled publication after restore
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: publish-meta
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'yzzhaophys/mihomo-rules'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install verified Mihomo
+        run: |
+          python3 -m pip install 'PyYAML>=6,<7'
+          curl -fsSL --retry 3 https://github.com/MetaCubeX/mihomo/releases/download/v1.19.32/mihomo-linux-amd64-v1.19.32.gz -o mihomo.gz
+          echo '8451100836c9eda194331c2babfad490b2faf30cebc1a04b0e76fd8ac2d35d10  mihomo.gz' | sha256sum -c -
+          gzip -dc mihomo.gz > mihomo
+          chmod +x mihomo
+      - run: python3 -m unittest discover -s tests -v
+      - name: Verify or restore a backup
+        run: python3 scripts/publish.py "$OPERATION"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPERATION: ${{ inputs.operation }}
+          RELEASE_TAG: ${{ inputs.tag }}
+          PAUSE: ${{ inputs.pause }}

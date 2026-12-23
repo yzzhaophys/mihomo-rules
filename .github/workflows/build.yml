@@ -11,33 +11,27 @@ on:
 
 permissions:
   contents: write
-
+concurrency:
+  group: publish-meta
+  cancel-in-progress: false
 jobs:
-  build:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'yzzhaophys/mihomo-rules'
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-
-      - name: 取上一版（70% 检查用）
-        run: git fetch --depth 1 origin meta && git worktree add prev FETCH_HEAD || mkdir -p prev/geo
-
-      - name: 准备 PyYAML 和 mihomo
+      - name: Install verified Mihomo
         run: |
-          pip install pyyaml
-          curl -sfL https://github.com/MetaCubeX/mihomo/releases/download/v1.19.32/mihomo-linux-amd64-v1.19.32.gz | gunzip > mihomo
+          python3 -m pip install 'PyYAML>=6,<7'
+          curl -fsSL --retry 3 https://github.com/MetaCubeX/mihomo/releases/download/v1.19.32/mihomo-linux-amd64-v1.19.32.gz -o mihomo.gz
+          echo '8451100836c9eda194331c2babfad490b2faf30cebc1a04b0e76fd8ac2d35d10  mihomo.gz' | sha256sum -c -
+          gzip -dc mihomo.gz > mihomo
           chmod +x mihomo
-
-      - name: 生成
+      - run: python3 -m unittest discover -s tests -v
+      - name: Build, validate, back up and publish
+        run: python3 scripts/publish.py build
         env:
+          GH_TOKEN: ${{ github.token }}
           PRIVATE_PATTERNS: ${{ secrets.PRIVATE_PATTERNS }}
-        run: python3 scripts/build.py --out out --prev prev/geo --mihomo ./mihomo --allow-shrink "${{ inputs.allow_shrink }}"
-
-      - name: 强推到 meta 分支（只留一次提交）
-        run: |
-          cd out
-          git init -q -b meta
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -qm "$(date -u +%F)"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" meta
+          ALLOW_SHRINK: ${{ inputs.allow_shrink }}
