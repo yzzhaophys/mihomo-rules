@@ -15,6 +15,10 @@
 - [配置仓库检查](https://github.com/yzzhaophys/clash-config-public/actions/workflows/validate-rules.yml)
   每天北京时间 09:30 另行检查全部已启用的远端规则。
 
+Actions 的 `cleanup` 每周日北京时间 08:00 按最后更新时间清理已结束的运行记录。
+成功保留 14 天，取消保留 7 天，失败、超时、启动失败和全部回滚工作流记录保留 90 天。
+其他状态跳过。手动运行默认仅预览，取消勾选 `dry_run` 才会删除。此操作不清理 Release。
+
 ## 备份和恢复
 
 发布前上传 [Releases](https://github.com/yzzhaophys/mihomo-rules/releases) 中的预发布附件 `rules.tar.gz`，回读核验后才更新 meta。
