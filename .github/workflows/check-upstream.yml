@@ -1,0 +1,22 @@
+name: Check upstream
+on:
+  schedule:
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: upstream-watch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: git fetch --no-tags https://github.com/uhovohu/mihomo-rules.git main
+      - run: python3 scripts/upstream.py
+        env:
+          GH_TOKEN: ${{ github.token }}
