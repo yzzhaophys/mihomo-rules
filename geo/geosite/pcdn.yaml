@@ -1,0 +1,62 @@
+# 来源：自己维护
+# 条数：45
+payload:
+# PCDN、P2P：借用户设备互传流量的节点和调度接口
+  # ── 抖音 P2P 调度（ndcpp）──
+  - vc-brain.ndcpp.com                 # 字节边缘节点的 P2P 调度
+  - vc-brain-lq.ndcpp.com
+  - vc-brain-hl.ndcpp.com
+  - vc-brain-http.ndcpp.com
+  - +.vc-brain-http.ndcpp.com.bytedns3.com   # 同上，字节自己的别名
+  - +.vc-brain-http.ndcpp.com.*.w.cdngslb.com  # 同上，阿里云 CDN 上的别名，中间一段是随机编码
+  - vc-gate.ndcpp.com                  # 对端分配接口（/sdk/get_peer）
+  - +.vc-gate.ndcpp.com.bytedns1.com   # 同上，字节自己的别名
+  - vc-mirror.ndcpp.com                # 打洞服务器（UDP 3478）
+  - +.ndcppx.com                       # 抖音视界备案，网站名「抖音网络调度」
+
+  # ── QQ 音乐 P2P（听歌时跟别家宽带用户互传，占上行）──
+  - twns.p2ptun.qq.com                 # 打洞用的 STUN（UDP 3478）
+  - tp2p.kg.qq.com                     # P2P 调度接口
+
+  # ── PCDN（借用户设备分发流量，抖音在用）──
+  - +.ydycdn.cn
+  - +.wuchuyun.com
+  - +.bjmxy.net
+  - +.kjykcdn.com
+
+  # ── PCDN（续）──
+  - +.smogflycloud.com
+
+  # ── PCDN（抖音在连）──
+  - +.jspcdn.cn                        # 杭州优云「极速 CDN」
+  - +.manlaxycloud.com                 # 北京漫星云
+  - +.fluxio.cn                        # 北京漫星云
+  - +.xinqiucc.com                     # 网心科技（星域云）
+  - +.kuiniuca.com                     # 网心科技
+  - +.comfylink.com                    # 网心科技
+  - +.tianwenca.com                    # 江西「节点之家 CDN」的数据上报
+
+  # ── 疑似 PCDN（抖音在连，查不实）──
+  - +.qrstuvwxyzab.com                 # 数字开头的乱码子域名
+  - +.yingt.fun                        # 上海莹田科技，子域名按动植物名轮换
+  - +.qiezibenpao.com                  # cf-gl 调度接口
+  - +.jomoxc.com                       # 百度「xcdn 产品服务」
+  - +.hanhuish.cn                      # 上海汉汇网络科技
+
+  # ── 疑似 PCDN（子域名随机、数量多）──
+  - +.pkoplink.com                     # 社区清单标「流氓必屏蔽」
+  - +.ydycdn.com                       # 跟 ydycdn.cn 同名
+  - +.cjjd14.com
+  - +.qtaeixd.com
+  - +.dahhxxttxs.com                   # 插件迷（extfans）也连过
+  - +.z1cdn.com
+  - +.sjxydc.com
+  - +.yslidc.com
+  - +.dizgslb.com
+  - +.wuchuyun.net                     # 跟 wuchuyun.com 同名
+  - +.hnzkclouds.com                   # 社区清单（Womsxd）收录
+  - +.jikeiot.cloud
+  - +.ugsdk.cn
+  - +.omnifly.cn
+  - +.novaloom.cn
+  - +.0kkkkkt.com

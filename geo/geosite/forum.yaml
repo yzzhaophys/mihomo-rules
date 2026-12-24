@@ -1,0 +1,32 @@
+# 来源：自己维护
+# 条数：18
+payload:
+# 论坛
+  - +.nodeplaza.com        # nodeplaza 论坛
+  - +.naixi.net            # 奶昔论坛
+
+  # ── 虫网 BUG NET ──
+  - +.bug.pw
+  - cdn.tailwindcss.com     # Tailwind CSS 官方 CDN；通用第三方服务（海外），目前只见虫网调用
+
+  # ── Linux.do 论坛 ──
+  - +.linux.do
+  - +.ldstatic.com          # Linux.do 静态资源
+
+  # ── LowEndTalk 论坛 ──
+  - +.lowendtalk.com
+  - +.lowendbox.com         # LowEndTalk 姊妹站
+  - +.vanillicon.com        # 论坛头像
+
+  # ── 论坛帖子里的图床 ──
+  - +.abcds.de
+  - +.imgdd.cc
+  - +.imgdd.com
+  - +.122808.xyz
+  - +.phototourl.com
+  - +.skyimg.net
+  - +.pinoss.com
+  - +.mini-tools.uk
+
+  # ── V2EX ──
+  - +.v2ex.com

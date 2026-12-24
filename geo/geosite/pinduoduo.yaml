@@ -1,0 +1,13 @@
+# 来源：上游 pinduoduo + 补充
+# 条数：8
+payload:
+  # ── 上游 pinduoduo ──
+  - +.pddcdn.com
+  - +.pddim.com
+  - +.pddpic.com
+  - +.pddugc.com
+  - +.pinduoduo.com
+  - +.pinduoduo.net
+  - +.yangkeduo.com
+  # ── 拼多多 ──
+  - +.hutaojie.com

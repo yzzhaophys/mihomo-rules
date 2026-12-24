@@ -1,0 +1,28 @@
+# 来源：上游 chinaunicom − chinaunicom@!cn + 补充
+# 条数：22
+payload:
+  # ── 上游 chinaunicom ──
+  - +.10010.com
+  - +.10010.com.cn
+  - +.10155.com
+  - +.114menhu.com
+  - +.169ol.com
+  - +.chinaunicom.cn
+  - +.chinaunicom.com
+  - +.chinaunicom.com.cn
+  - +.mychinaunicom.com
+  - +.smartont.net
+  - +.unicom
+  - +.unicompayment.com
+  - +.wo-adv.cn
+  - +.wo.cn
+  - +.wo.com.cn
+  - +.wo116114.com
+  - +.wocloud.com.cn
+  - +.woread.com.cn
+  - +.wosms.cn
+  - +.xn--8y0a063a
+  # ── 中国联通（原 fakeipfilter，上游没有的） ──
+  - +.opencloud.wostore.cn
+  # ── 联通商城 ──
+  - +.10010.cn

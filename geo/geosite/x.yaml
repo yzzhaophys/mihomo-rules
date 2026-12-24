@@ -1,0 +1,44 @@
+# 来源：上游 x + 补充
+# 条数：35
+payload:
+  # ── 上游 x ──
+  - +.ads-twitter.com
+  - +.cms-twdigitalassets.com
+  - +.grok.com
+  - +.grokbot.com
+  - +.grokipedia.com
+  - +.periscope.tv
+  - +.pscp.tv
+  - +.t.co
+  - +.tellapart.com
+  - +.tweetdeck.com
+  - +.twimg.com
+  - +.twitpic.com
+  - +.twitter.biz
+  - +.twitter.com
+  - +.twitter.jp
+  - +.twitter.map.fastly.net
+  - +.twittercommunity.com
+  - +.twitterflightschool.com
+  - +.twitterinc.com
+  - +.twitteroauth.com
+  - +.twitterstat.us
+  - +.twtrdns.net
+  - +.twttr.com
+  - +.twttr.net
+  - +.twvid.com
+  - +.vine.co
+  - +.x.ai
+  - +.x.com
+  # ── Grok App 的报错上报、客服（带 Grok 专属编号）──
+  - o4508179396558848.ingest.us.sentry.io
+  - egv4py1c-ios.mobile-messenger.intercom.com
+  # ── X App 的报错上报（带专属编号）──
+  - o30969.ingest.us.sentry.io
+  # ── X Money 的报错上报（带专属编号）──
+  - o438986.ingest.sentry.io
+  # ── Grok App 用到的第三方服务 ──
+  - +.hightouch-events.com        # Hightouch 事件收集；通用第三方服务（海外），目前只见 Grok 调用
+  - +.braze.com                   # Braze 推送、站内消息；通用第三方服务（海外），目前只见 Grok 调用
+  # ── 广告追踪：Grok App 带的 ──
+  - api.mixpanel.com                             # Mixpanel 使用统计；通用第三方服务（海外），目前只见 Grok 调用

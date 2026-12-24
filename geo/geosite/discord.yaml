@@ -1,0 +1,61 @@
+# 来源：上游 discord + 补充
+# 条数：54
+payload:
+  # ── 上游 discord ──
+  - +.airhorn.solutions
+  - +.airhornbot.com
+  - +.bigbeans.solutions
+  - +.dis.gd
+  - +.discord-activities.com
+  - +.discord.co
+  - +.discord.com
+  - +.discord.design
+  - +.discord.dev
+  - +.discord.gg
+  - +.discord.gift
+  - +.discord.gifts
+  - +.discord.media
+  - +.discord.new
+  - +.discord.store
+  - +.discord.tools
+  - +.discordactivities.com
+  - +.discordapp.com
+  - +.discordapp.io
+  - +.discordapp.net
+  - +.discordcdn.com
+  - +.discordmerch.com
+  - +.discordpartygames.com
+  - +.discordsays.com
+  - +.discordstatus.com
+  - +.watchanimeattheoffice.com
+  - discord-attachments-uploads-prd.storage.googleapis.com
+  - hammerandchisel.ssl.zendesk.com
+  # ── Discord 自己的服务 ──
+  - +.discordapp.page.link                                   # 邀请短链
+  - +.discord-attachments-uploads-prd.storage.googleapis.com # Discord 自己的谷歌云存储桶
+  - +.hammerandchisel.ssl.zendesk.com                        # 客服
+  - o64374.ingest.sentry.io                                  # 崩溃上报
+  # ── 服务器导航、机器人站 ──
+  - +.top.gg
+  - +.disboard.org
+  - +.discord.center
+  - +.discord.me
+  - +.discord.st
+  - +.discordinvites.net
+  - +.discordbee.com
+  - +.discordbotlist.com
+  - +.discordexpert.com
+  - +.discordhome.com
+  - +.discordhub.com
+  - +.discordlist.me
+  - +.discordlist.space
+  - +.discords.com
+  - +.discordservers.com
+  - +.discordtop.com
+  - +.disforge.com
+  - +.dyno.gg
+  - +.findadiscord.com
+  - +.mee6.xyz
+  - o22381.ingest.us.sentry.io                                # 报错上报（另一个编号）
+  # ── Discord 用到的第三方服务 ──
+  - +.klipy.com                   # Klipy GIF 搜索；通用第三方服务（海外），目前只见 Discord 调用

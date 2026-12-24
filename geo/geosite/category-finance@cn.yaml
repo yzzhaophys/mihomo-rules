@@ -1,0 +1,20 @@
+# 来源：上游 category-finance@cn − 其他所有规则集
+# 条数：16
+payload:
+  # ── 上游 category-finance@cn ──
+  - +.financialsoccer.com.cn
+  - +.ifastps.com.cn
+  - +.mastercard.cn
+  - +.mastercard.com.cn
+  - +.practicalmoneyskills.cn
+  - +.practicalmoneyskills.com.cn
+  - +.priceless.com.cn
+  - +.pricelessbeijing.cn
+  - +.pricelessbeijing.com.cn
+  - +.travelex.com.cn
+  - +.visa.cn
+  - +.visa.com.cn
+  - +.visainfinite.cn
+  - +.visapay.cn
+  - +.visaplatinum.cn
+  - +.visaplatinum.com.cn

@@ -1,0 +1,78 @@
+# 来源：自己维护
+# 条数：59
+payload:
+# VPS 相关：VPS 商家、比价、中转面板等
+  # ── VPS 商家 ──
+  - +.rfchost.com
+  - +.sharon.io
+  - +.meowvps.com
+  - +.meowimg.com          # MeowVPS 图床
+  - +.img.icons8.com       # 图标站，VPS 商家页面在用
+  - +.hkcloudx.com         # HKCloudX（hcxhk 商家）
+  - +.ciallonet.works      # Ciallo Networks
+  - +.ciallonetworks.com   # Ciallo Networks
+  - +.kfcloud.net          # KFCloud（KFCHK 商家）
+  - +.nodehatch.com        # Node Hatch
+  - +.pqs.pw               # PQS 彼得巧私有雲（台湾 VPS 商家）
+  - +.kaze.network         # Kaze 云
+  - +.hbyzn.cn             # 小型 IDC
+
+  # ── VPS 工具 ──
+  - +.pickmyvps.com        # VPS 比价
+  - +.relaypanel.dev       # RelayPanel 中转面板官网
+  - +.check.place          # IP 质量检测报告
+
+  # ── 机场 ──
+  - +.tcscloud.net         # TCS
+
+  # ── 域名注册 ──
+  - +.spaceship.com        # Spaceship 域名注册商
+  - +.spaceship-cdn.com    # Spaceship 静态资源
+  - +.engagement.ai        # 在线客服插件；通用第三方服务（海外），目前只见 Spaceship 调用
+
+  # ── VPS 商家（续）──
+  - +.vmiss.com            # VMISS
+  - +.hostinger.com        # Hostinger
+  - +.hostingerapp.com     # Hostinger
+  - +.dmit.io              # DMIT
+  - +.dmit.click           # DMIT 邮件
+  - +.moonvm.com           # MoonVM
+  - +.flawlessnode.com     # FlawlessNode
+  - +.fachost.cloud        # Fachost
+  - +.isif.net             # ISIF
+  - +.szcdn.com            # 九曲云
+  - +.bandwagonhost.com    # 搬瓦工
+  - +.v.ps                 # V.PS
+  - +.claw.cloud           # ClawCloud
+  - +.racknerd.com         # RackNerd
+  - +.netcup.de            # netcup
+
+  # ── VPS 工具（续）──
+  - +.peeringdb.com        # PeeringDB 机房网络数据库
+  - +.flagsapi.com         # 国旗图标接口，VPS 商家页面在用
+  - +.dartnode.com         # DartNode
+  - +.datawavetechnologies.com   # DataWave
+  - +.datawave.sh          # DataWave
+  - +.zgovps.com           # ZGOVPS
+  - +.plesk.com            # Plesk 建站面板
+  - +.nexkr.sh             # NexKr（韩国家宽 VPS）
+  - +.ibsgss.uk            # TcpQuality 线路测速
+
+  # ── VPS 商家（续二） ──
+  - +.nnc.sh
+  - +.zorocloud.com
+  - +.buzz.dev
+  - +.guards.re
+  - +.lowendspirit.com
+
+  # ── IP、域名注册机构和查询 ──
+  - +.iana.org
+  - +.apnic.net
+  - +.arin.net
+  - +.ripe.net
+  - +.peering.tw
+  - +.example.com
+  - +.example.org
+  - eu.org
+  - +.nic.ua
+  - +.miqingju.com

@@ -1,0 +1,203 @@
+# 来源：上游 category-cryptocurrency − binance − bybit − okx − huobi − coinbase − 其他所有规则集 + 补充
+# 条数：189
+payload:
+  # ── 上游 category-cryptocurrency ──
+  - +.1inch.io
+  - +.aave.com
+  - +.asproex.com
+  - +.asproexapi.com
+  - +.bestchange.com
+  - +.bestchange.net
+  - +.bestchange.ru
+  - +.bingx.com
+  - +.bisq.io
+  - +.bisq.network
+  - +.bitbank.cc
+  - +.bitcoin.org
+  - +.bitcoincore.org
+  - +.bitfinex.com
+  - +.bitflyer.com
+  - +.bitflyer.jp
+  - +.bitlayer.org
+  - +.bitmex.com
+  - +.bitquick.co
+  - +.bitsquare.io
+  - +.bitstamp.net
+  - +.bittrex.com
+  - +.blast.io
+  - +.blockchain.com
+  - +.blockchair.com
+  - +.blockchair.net
+  - +.blockfrost.io
+  - +.btcbox.co.jp
+  - +.cex.io
+  - +.chainid.network
+  - +.clearpool.finance
+  - +.coinalyze.net
+  - +.coindesk.com
+  - +.coingate.com
+  - +.coingecko.com
+  - +.coinglass.com
+  - +.coinmap.org
+  - +.coinmarketcap.com
+  - +.coinone.co.kr
+  - +.coinonecore.com
+  - +.coinonecorp.com
+  - +.coredao.org
+  - +.crypto.com
+  - +.cryptocompare.com
+  - +.cryptoid.info
+  - +.cryptomus.com
+  - +.curve.fi
+  - +.cyberx.com
+  - +.debank.com
+  - +.debot.ai
+  - +.delets.cash
+  - +.delets.online
+  - +.deribit.com
+  - +.devcon.org
+  - +.dogecoin.com
+  - +.drpc.org
+  - +.dydx.exchange
+  - +.ethereum.foundation
+  - +.ethereum.org
+  - +.etherscan.io
+  - +.fantom.foundation
+  - +.fantom.network
+  - +.fiat24.com
+  - +.flare.network
+  - +.fundingrates.xyz
+  - +.gate.com
+  - +.gate.io
+  - +.gate.tv
+  - +.gateapi.io
+  - +.gatedata.org
+  - +.gateimg.com
+  - +.gateio.live
+  - +.gateio.services
+  - +.gemini.com
+  - +.gmgn.ai
+  - +.guardarian.com
+  - +.hashflow.com
+  - +.hyperliquid.xyz
+  - +.infura.io
+  - +.invity.io
+  - +.isafepal.com
+  - +.kraken.com
+  - +.kraken.onl
+  - +.kucoin.com
+  - +.kucoin.plus
+  - +.kurs.expert
+  - +.lighter.exchange
+  - +.lighter.xyz
+  - +.litecoin.org
+  - +.localbitcoins.com
+  - +.localbitcoinschain.com
+  - +.maple.finance
+  - +.megaeth.com
+  - +.merkl.xyz
+  - +.metalpha.finance
+  - +.metamask.io
+  - +.mexc.co
+  - +.mexc.com
+  - +.mexcsensors.com
+  - +.mytokenapi.com
+  - +.nexo.com
+  - +.nexo.io
+  - +.nodereal.io
+  - +.oasis.io
+  - +.onekey-asset.com
+  - +.onekey.so
+  - +.onekeycn.com
+  - +.onemoment.cc
+  - +.onfinality.io
+  - +.opensea.io
+  - +.osl.com
+  - +.paxful.com
+  - +.payget.pro
+  - +.platov.co
+  - +.pod-15-sunco-ws.zendesk.com
+  - +.polymarket.com
+  - +.ramon.cash
+  - +.ramon.money
+  - +.redotpay.com
+  - +.redotpay.zendesk.com
+  - +.ripple.com
+  - +.rsk.co
+  - +.safepal.com
+  - +.satoshilabs.com
+  - +.solidifi.app
+  - +.stealthex.io
+  - +.straitsx.com
+  - +.taiko.xyz
+  - +.theblock.co
+  - +.thirdweb.com
+  - +.trezor.io
+  - +.truefi.io
+  - +.trustwallet.com
+  - +.unisat.io
+  - +.uniswap.org
+  - +.walletconnect.com
+  - +.walletconnect.org
+  - +.web3modal.org
+  - +.wintermute.com
+  - +.wynd.network
+  - +.wyndlabs.ai
+  - +.zapper.fi
+  - +.zb.app
+  - +.zb.com
+  - +.zb.io
+  - +.zb.live
+  - +.zklighter.elliot.ai
+  - deribit.cdn.prismic.io
+  - onekey.zendesk.com
+  - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+  # ── 行情、区块浏览器、公链、钱包（原在 Bybit）──
+  - +.geckoterminal.com
+  - +.dappradar.com
+  - +.basescan.org
+  - +.tronscan.org
+  - +.btrscan.com
+  - +.aptoslabs.com
+  - +.aptosnames.com
+  - +.panora.exchange
+  - +.ng-dex.com
+  - +.triple.app
+  # ── 公链、钱包、出入金（原在 Bitget）──
+  - +.alchemy.com
+  - +.arbitrum.io
+  - +.paydify.com
+  # ── 上游合集里托管在亚马逊上的具体地址 ──
+  - d3r7nsslvs6aaf.cloudfront.net
+  - +.rp-static-apne1.s3.ap-northeast-1.amazonaws.com
+  # ── CoinGlass App ──
+  - +.cg-mapi.com                  # CoinGlass App 接口
+  - +.coinglasscdn.com             # CoinGlass 静态资源
+  - +.coinglass.io                # CoinGlass App 实时推送
+  - mpush-api.aliyun.com           # 阿里云推送注册接口；通用第三方服务（国内），目前只见 CoinGlass 调用
+  # ── CoinGlass 网页 ──
+  - +.cgmdsa.com                   # CoinGlass 自建的报错上报（Sentry）
+  - +.termly.io                    # Termly Cookie 同意弹窗；通用第三方服务（海外），目前只见 CoinGlass 调用
+  # ── Coinalyze 网页 ──
+  # Ad-Shield 反广告拦截：被拦后会不断换新域名重试，所以放行
+  - +.html-load.com                # Ad-Shield；通用第三方服务（海外），目前只见 Coinalyze 调用
+  - +.html-load.cc                 # Ad-Shield 备用域名
+  - +.content-load.com             # Ad-Shield 备用域名
+  - +.content-loader.com           # Ad-Shield 备用域名
+  - +.css-load.com                 # Ad-Shield 备用域名
+  - +.js-load.com                  # Ad-Shield 备用域名
+  - +.coastbranch.mobi             # Ad-Shield 备用域名
+  - +.error-report.com             # Ad-Shield 上报
+  - d20ibregd5rtgz.cloudfront.net  # Ad-Shield 加载脚本（core.js），托管在亚马逊 CloudFront
+  # ── GMGN（链上交易平台）──
+  - +.gmgn.mobi
+  - +.wsrv.nl                      # 图片代理；通用第三方服务（海外），目前只见 GMGN 调用
+  # ── 加密货币研究、数据站 ──
+  - +.glassnode.com        # Glassnode 链上数据
+  - +.bitbo.io             # Bitbo 比特币数据
+  - +.sosovalue.com        # SoSoValue ETF 数据
+  - +.farside.co.uk        # Farside ETF 资金流
+  - +.tftc.io              # TFTC 比特币资讯
+  # ── 币圈网站 ──
+  - +.maicoin.com
+  - +.tiabtc.com

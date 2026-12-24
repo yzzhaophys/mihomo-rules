@@ -1,0 +1,87 @@
+{
+  "name": "Anthropic 拦截",
+  "description": "由 mihomo 规则 anthropic 生成，勾选即拦截",
+  "rules": [
+    {
+      "action": "deny",
+      "priority": "high",
+      "process": "any",
+      "direction": "outgoing",
+      "remote-domains": [
+        "anthropic.com",
+        "claude.ai",
+        "claude.com",
+        "clau.de",
+        "claudemcpclient.com",
+        "claudemcpcontent.com",
+        "claudeusercontent.com",
+        "cdn.anthropic.com",
+        "anthropic.com.cdn.cloudflare.net",
+        "servd-anthropic-website.b-cdn.net",
+        "statsigapi.net",
+        "intercom.io",
+        "intercomcdn.com",
+        "intercomassets.com",
+        "siftscience.com",
+        "sift.com",
+        "anthropic.auth0.com",
+        "anthropic-com.ghost.io",
+        "browser-intake-us5-datadoghq.com",
+        "logs.us5.datadoghq.com",
+        "datadog.pool.ntp.org",
+        "claude.site",
+        "claude.app",
+        "claude.dev",
+        "claude.new",
+        "claudepages.dev",
+        "claudestudio.com",
+        "claudeacademy.com",
+        "antspace.dev",
+        "chatbotclaude.com",
+        "anthropic.team",
+        "ant.dev",
+        "sillylittleguy.org",
+        "interface.feedback",
+        "bun.sh",
+        "bun.com"
+      ]
+    },
+    {
+      "action": "deny",
+      "priority": "high",
+      "process": "any",
+      "direction": "outgoing",
+      "remote-hosts": [
+        "claude-public-asset.s3-us-west-2.amazonaws.com",
+        "servd-anthropic-website.b-cdn.net",
+        "o1158394.ingest.us.sentry.io",
+        "assets-developers.ringcentral.com",
+        "netstorage.ringcentral.com",
+        "metricool.com",
+        "www.pga.com",
+        "zohomcp-development.zohostratus.com",
+        "agents.myclickfunnels.com",
+        "downloads.buffer.com",
+        "padlet.net",
+        "us-shard-b.filevineapp.com",
+        "mcp.pennylane.com",
+        "qbo-connector.meridian.pilot.com",
+        "app.subtotal.com",
+        "partners.vidiq.com",
+        "ask.cna.com.tw"
+      ]
+    },
+    {
+      "action": "deny",
+      "priority": "high",
+      "process": "any",
+      "direction": "outgoing",
+      "remote-addresses": [
+        "160.79.104.0/23",
+        "2607:6bc0::/48",
+        "209.249.57.0/24",
+        "2607:6bc0:11::/48"
+      ]
+    }
+  ]
+}

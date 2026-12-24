@@ -1,0 +1,431 @@
+# 来源：自己维护
+# 条数：266
+payload:
+# 国内杂项：上游没有单独文件的国内小应用
+  # ── Go 镜像（七牛云） ──
+  - +.goproxy.cn
+  - +.goproxy.io
+
+  # ── 水便利（微信小程序） ──
+  - +.shuiyuncang.com
+  - +.shuibianli.net.cn
+
+  # ── FutureEcho Pro ──
+  - +.music01.mefun.vip
+
+  # ── 刻度人生 ──
+  - +.vcards.metowolf.com
+
+  # ── 金十数据 ──
+  - +.jin10.com
+
+  # ── Whinbrook 推送 ──
+  - +.whinbrook.com        # 推送服务，联通江苏，端口 9681
+
+  # ── OneClip 剪贴板同步 ──
+  - +.oneclip.cloud        # 腾讯云
+
+  # ── NewMax 国内站 ──
+  - +.newmax.cc            # 电信
+
+  # ── 观潮 TV ──
+  - +.guanchaotv.com       # 视频站，阿里云 / 联通
+
+  # ── Bark 推送 ──
+  - api.day.app            # 服务器在香港腾讯云
+
+  # ── 广发信用卡 App 的消息推送（EMQX 云，美国东部；cd1e8550 是广发专属实例号）──
+  - cd1e8550.ala.us-east-1.emqxsl.com
+
+  # ── 律动 BlockBeats（币圈资讯 App，服务器在国内）──
+  - +.blockbeats.cn
+
+  # ── OPPO 商城 / 欢太 ──
+  - +.oppo.com
+  - +.oppo.cn
+  - +.heytap.com
+  - +.heytapmobi.com
+  - +.heytapcs.com
+  - +.heytapdownload.com
+  - +.heytapimage.com
+  - +.heytapimg.com       # 一加官网图片 CDN
+  - +.allawnfs.com
+  - +.allawnofs.com
+  - +.allawntech.com
+  - +.opstatics.com
+  - +.myoas.com            # OPPO 商城
+
+  # ── 美的美居 ──
+  - +.midea.com
+  - +.midea.cn
+  - +.midea.com.cn
+  - +.smartmidea.net
+  - +.msmartlife.cn
+  - +.msmartlife.com
+  - +.mdcdn.cn
+
+  # ── 奥克斯空调 ──
+  - +.aux-home.com
+  - +.auxgroup.com
+  - +.auxsmart.com.cn
+  - +.auxshop.cn
+  - +.auxshop.com
+
+  # ── 唯品会 ──
+  - +.vip.com
+  - +.appsimg.com
+  - +.vipstatic.com
+  - +.vpimg1.com
+  - +.vpimg2.com
+  - +.vpimg3.com
+  - +.vpimg4.com
+
+  # ── 微店 ──
+  - +.weidian.com
+  - +.geilicdn.com
+
+  # ── 汇付天下（支付）──
+  - +.huifu.com
+  - +.cloudpnr.com
+
+  # ── 北京一卡通 ──
+  - +.bmac.com.cn
+
+  # ── 完美邮箱（111 / 88 邮箱）──
+  - +.111.com
+  - +.88.com
+
+  # ── MobTech（App 内嵌的一键登录、验证 SDK）──
+  - +.tec73.com
+
+  # ── 购物党（比价浏览器插件）──
+  - +.gwdang.com
+
+  # ── Infinity 新标签页（浏览器插件）──
+  - +.infinitynewtab.com
+  - +.inftab.com
+
+  # ── 聚合图床 ──
+  - +.imgdb.cn
+
+  # ── iOS 装机工具 ──
+  - +.25mao.com            # 猫源，越狱插件源
+  - +.dumpapp.com          # DumpApp，IPA 下载、签名
+  - +.82flex.com           # 82Flex，越狱插件开发者（插件授权验证）
+
+  # ── 发卡 / 代充站 ──
+  - +.wzyp.cn              # 数卡星球
+  - +.ldxp.cn              # 链动小铺
+  - +.dittocdn.com         # 跟这两个站同时出现，应是图片源
+
+  # ── 归属未知：园林绿化公司网站；只见 iPhone 连过一次 ──
+  - +.baixingyllh.com
+
+  # ── 交管 12123 ──
+  - +.122.gov.cn
+
+  # ── 国家电网 ──
+  - +.sgcc.com.cn
+
+  # ── 生活缴费（邦道科技）──
+  - +.bangdao-tech.com
+
+  # ── 抖音插件的接口；服务器在海外，插件类一律直连 ──
+  - +.qsy.ink              # DYYY 视频解析（香港）
+  - +.xxdou.icu            # 香港 154.37.220.253，App 也直接按 IP 连，IP 在 geoip/cn-misc
+  - hjj-helper-notice.netlify.app
+  - +.petdex.dev           # 同一时段抖音连的资源站
+
+  # ── NextTrace 路由追踪（查 IP 归属地）；服务器在美国，直连能通 ──
+  - +.nxtrace.org
+
+  # ── 小桑的个人站（古诗文起名）──
+  - +.xiaosang.net
+
+  # ── rzico（微信里打开的页面资源，阿里云 CDN）──
+  - +.rzico.com
+
+  # ── 字体站（国内）──
+  - +.zitidao.com          # 字体岛
+  - +.fontg.com
+  - +.monotype-asia.com    # Monotype 中国站
+
+  # ── Mac 软件站（国内）──
+  - +.foxmac.com
+
+  # ── 政府、学校网站 ──
+  - +.gov.cn
+  - +.edu.cn
+  - +.nontax.com.cn
+  - +.chnctdid.cn
+
+  # ── 唯品会（续） ──
+  - +.appvipshop.com
+  - +.vipshop.com
+  - +.vpal.com
+
+  # ── 滴滴 ──
+  - +.udache.com
+  - +.didi.cn
+  - +.diditaxi.com.cn
+  - +.didistatic.com
+  - +.xiaojukeji.com
+
+  # ── 哈啰 ──
+  - +.hellobike.com
+  - +.51downapp.cn
+
+  # ── 融云（即时通讯） ──
+  - +.rong-edge.com
+
+  # ── 一加、ColorOS ──
+  - +.oneplus.com
+  - +.oneplus.cn
+  - +.coloros.com
+
+  # ── 搜款网 ──
+  - +.vvic.com
+
+  # ── 企迈（餐饮点单小程序） ──
+  - +.qmai.cn
+
+  # ── 打单软件（拼多多商家用） ──
+  - +.smart3f.com
+  - +.cxb123.com
+
+  # ── 在线客服：智齿、美洽 ──
+  - +.sobot.com
+  - +.meiqia.com
+  - +.meiqiacloud.com
+
+  # ── 360 ──
+  - +.so.com
+  - +.qhimg.com
+  - +.qhimgs1.com
+  - +.qhres2.com
+  - +.baomitu.com
+
+  # ── 微博 ──
+  - +.weibo.com
+  - +.sinaimg.cn
+  - +.t.cn
+
+  # ── 36 氪 ──
+  - +.36kr.com
+  - +.36krcdn.com
+  - +.36dianping.com
+  - +.opstatistics.cn
+
+  # ── 新闻、资讯 ──
+  - +.ifeng.com
+  - +.ifengimg.com
+  - +.sohu.com
+  - +.itc.cn
+  - +.ithome.com
+  - +.sspai.com
+  - +.people.com.cn
+  - +.secrss.com
+  - +.china.com
+  - +.dahe.cn
+  - +.chinastarmarket.cn
+  - +.bendibao.com.cn
+
+  # ── 影音、漫画 ──
+  - +.iqiyipic.com
+  - +.douyu.com
+  - +.kuaikanmanhua.com
+
+  # ── 影视站资源（从影视站点开） ──
+  - +.lkkwip.cn
+
+  # ── 论坛 ──
+  - +.52pojie.cn
+  - +.chiphell.com
+  - +.watcha.cn
+
+  # ── 字体站（国内，续） ──
+  - +.zku.net
+  - +.hellofont.cn
+  - +.etrump.net
+  - +.17font.com
+  - +.fontke.com
+  - +.zitijia.com
+  - +.izihun.com
+  - +.foundertype.com
+  - +.51ifonts.com
+  - +.ifonts.com
+  - +.fontgoods.com
+  - +.fonts.net.cn
+  - +.qiuziti.com
+  - +.font.cn
+  - +.zitixiazai.cn
+  - +.aitesu.com
+  - +.makefont.com
+  - +.likefont.com
+  - +.mianfeiziti.com
+  - +.zitiziyuan.com
+  - +.haoduoziti.com
+  - +.miao3.cn
+  - +.wenyue.cn
+  - +.fontx.cn
+  - +.zhaozi.cn
+  - +.webfont.com
+  - +.100font.com
+  - +.xiazaiziti.com.cn
+  - +.tsanger.cn
+  - +.md51.cn
+  - +.doany.cn
+  - +.dynacw.com.cn
+
+  # ── 设计素材站 ──
+  - +.zcool.cn
+  - +.uisdc.com
+  - +.chinaz.com
+  - +.chinaz.net
+  - +.mobanwang.com
+  - +.ypppt.com
+  - +.ibaotu.com
+  - +.aigei.com
+  - +.psdee.com
+  - +.lianty.cn
+
+  # ── 软件下载站 ──
+  - +.ddooo.com
+  - +.downxia.com
+  - +.btii.cn
+  - +.v78q.com
+  - +.jb51.net
+  - +.jbzj.com
+
+  # ── Mac 软件站（国内，续） ──
+  - +.lizhi.shop
+  - +.paipay.net
+
+  # ── ATK、VXE 键鼠驱动 ──
+  - +.atkgear.com
+  - +.atk.pro
+  - +.vxe.com
+
+  # ── 公共图床（国内） ──
+  - +.boltp.com
+  - +.cdn1.vip
+  - +.png.pub
+  - +.afdiancdn.com
+
+  # ── 公共前端资源 CDN ──
+  - +.zstatic.net
+  - +.jsdmirror.com
+  - jsd.onmicrosoft.cn
+  - +.iocdn.cc
+
+  # ── 验证码、网站防护 ──
+  - +.dingxiang-inc.com
+  - +.chaitin.cn
+  - +.yunaq.com
+
+  # ── App 内嵌的第三方服务 ──
+  - +.hpplay.cn
+  - +.meishesdk.com
+  - +.dianhua.cn
+  - +.sensorsdata.cn
+  - +.flashcat.cloud
+  - web.cdn.openinstall.io
+  - +.xiaoeknow.com
+
+  # ── 交通卡、车机 ──
+  - +.snowballtech.com
+  - +.bmw-afc.com.cn
+
+  # ── iOS 装机工具（续） ──
+  - +.udids.cn
+  - +.irisjade.cn
+
+  # ── 比价狗（比价浏览器插件） ──
+  - +.bijiago.com
+
+  # ── 零散国内网站 ──
+  - +.51wnl-cq.com
+  - +.hitokoto.cn
+  - +.ouranic.cn
+  - +.zvo.cn
+  - +.wcode.net
+  - +.3rcd.com
+  - +.taoke-cn.cn
+  - +.tujidu.com
+  - +.aa1.cn
+  - +.dafork.com
+  - +.timbrd.com
+  - +.vlink.cc
+  - +.vlinkx.cn
+  - +.uouin.com
+  - +.chinac.com
+  - +.zhinengxiyifang.cn
+
+  # ── 抖音里打开的网页 ──
+  - +.jishitailai.com
+
+  # ── 广告追踪：哈啰、微店带的 ──
+  - +.tobidad.cn                                 # 广告 SDK
+
+  # ── 广告追踪：抖音、QQ 音乐都带的 ──
+  - +.miaozhen.com                               # 秒针，广告监测
+
+  # ── 广告追踪：哪个 App 带的还没查到 ──
+  - +.mentamob.com                               # 广告 SDK
+  - +.yunxish.com                                # 广告 SDK，跟 mentamob.com 同时出现
+  - +.iggrowth.cn                                # 广告 SDK，跟 mentamob.com 同时出现
+  - +.igame58.com                                # 广告或小游戏上报
+  - +.rtbasia.com                                # RTBAsia 广告监测
+  - +.ipinyou.com                                # 品友，广告投放
+  - +.ctrmi.cn                                   # 央视市场研究，广告监测
+
+  # ── 卡网（服务器在国内） ──
+  - +.xm003.com
+  - +.kmdian.com
+
+  # ── 云手机、网站统计（服务器在国内） ──
+  - +.duoplus.net
+  - +.data4.net
+
+  # ── SenPlayer 的影片信息接口（深圳） ──
+  - scrape-sz.senmuse.com
+
+  # ── 芒果 TV ──
+  - +.hitv.com
+
+  # ── 字体站、软件站页面带的资源 ──
+  - +.tacool.com
+  - +.myseot.com
+  - +.bakstotre.com
+  - +.appmobile.cn
+
+  # ── 零散国内网站（续） ──
+  - nav.ourzhishi.top
+  - +.videoku.net
+  - +.eruptdm.com
+  - +.lnk0.com
+
+  # ── 字体站（国内，三） ──
+  - +.0font.com
+  - +.fontru.com
+  - +.meishuzi.com
+  - +.fontge.com
+  - +.ttfont.com
+  - +.ztxz.net
+
+  # ── 网盘搜索、软件下载 ──
+  - +.shenzjd.com
+  - +.30405.com
+
+  # ── Parallels 中国站、NuPhy 键盘驱动国内站 ──
+  - +.parallels.cn
+  - +.nuphyio.com
+
+  # ── 归属未知：邮件回调地址，只见邮件 App 连；effirst 归属也未知 ──
+  - +.suredeliverses.com
+  - +.effirst.com
+
+  # ── 独立活动网站，从支付宝里打开 ──
+  - +.iyoudui.cn
+  - +.iyoudui.com
+  - +.19ego.cn

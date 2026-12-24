@@ -1,0 +1,244 @@
+# 来源：上游 category-ai-chat-!cn − 删减 − 其他所有规则集 + 补充
+# 条数：220
+payload:
+  # ── 上游 category-ai-chat-!cn ──
+  - +.agentclientprotocol.com
+  - +.anythingllm.com
+  - +.arena.ai
+  - +.artificialanalysis.ai
+  - +.bolt.new
+  - +.chutes.ai
+  - +.clawhub.ai
+  - +.cline.bot
+  - +.clipdrop.co
+  - +.coderabbit.ai
+  - +.cohere.ai
+  - +.cohere.com
+  - +.commandcode.ai
+  - +.context7.com
+  - +.crewai.com
+  - +.deepwiki.com
+  - +.deepwiki.org
+  - +.devin.ai
+  - +.diabrowser.com
+  - +.diabrowser.engineering
+  - +.dify.ai
+  - +.dreamgen.com
+  - +.duck.ai
+  - +.h2o.ai
+  - +.jasper.ai
+  - +.kimi.ai
+  - +.kiro.dev
+  - +.kling.ai
+  - +.langchain.com
+  - +.lmstudio.ai
+  - +.lovable.app
+  - +.lovable.dev
+  - +.lovableproject.com
+  - +.lovart.ai
+  - +.magnific.com
+  - +.midjourney.com
+  - +.minimax.io
+  - +.mistral.ai
+  - +.moonshot.ai
+  - +.notegpt.io
+  - +.nousresearch.com
+  - +.novelai.net
+  - +.ollama.com
+  - +.openart.ai
+  - +.openclaw.ai
+  - +.opencode.ai
+  - +.openrouter.ai
+  - +.openspec.dev
+  - +.plannotator.ai
+  - +.qoder.com
+  - +.qwen.com
+  - +.sider.ai
+  - +.spicywriter.com
+  - +.suno.ai
+  - +.suno.com
+  - +.syntx.ai
+  - +.tabbit.ai
+  - +.talkai.info
+  - +.tapnow.ai
+  - +.tripo3d.ai
+  - +.typesafe.ai
+  - +.undetectable.ai
+  - +.v0.dev
+  # ── AI 中转 / API 平台 ──
+  - +.derouter.ai           # DeRouter，Claude / GPT API 中转
+  - +.derouter.network      # DeRouter 另一个域名
+  - +.newmax.ai             # NewMax AI 自动化平台
+  - +.9aib.com              # 9AIB AI 聊天站
+  - +.nextchat.club         # NextChat API
+  - +.t3.codes              # T3 Code，编程 AI 代理控制台
+  - +.catrouter.io          # CatRouter 开发者 API 平台
+  - +.cat-infra.com         # CatRouter 接口（cpa2 / bus）
+  - +.catrouter-api.com     # CatRouter 接口
+  - +.deeprelay.ai          # DeepRelay，DeepSeek API 中转
+  # ── Augment Code ──
+  - +.augmentcode.com       # Augment Code 编程助手
+  # ── 其他 AI ──
+  - +.together.xyz          # Together AI 接口
+  - +.poke.com              # Poke，通过 iMessage 聊天的 AI 助手
+  - +.models.dev            # 各家模型参数、价格目录
+  - kelivo.psycheas.top     # Kelivo，AI 聊天客户端
+  # ── DeepL 翻译 ──
+  - +.deepl.com
+  # ── MCP 协议官网 ──
+  - +.modelcontextprotocol.io
+  - +.modelcontextprotocol.org
+  - +.modelcontextprotocol.net
+  - +.modelcontextprotocol.com
+  # ── 智谱国际版 ──
+  - +.z.ai
+  # ── 模型 API 平台 ──
+  - +.replicate.com
+  - +.replicate.delivery
+  - +.fireworks.ai
+  - +.deepinfra.com
+  - +.novita.ai
+  # ── 对话、搜索 ──
+  - +.character.ai
+  - +.inflection.ai         # Inflection AI
+  - +.pi.ai                 # Pi，Inflection 的对话助手
+  - +.phind.com
+  - +.you.com
+  - +.genspark.ai
+  - +.lmarena.ai            # 已改名 Arena，跳到 arena.ai
+  # ── 编程、做网站 ──
+  - +.replit.com
+  - +.replit.dev
+  - +.replit.app
+  - +.repl.co
+  - +.repl.it
+  - +.v0.app                # v0（Vercel）
+  - +.kilo.ai               # Kilo 编程助手
+  - +.factory.ai            # Factory 编程智能体
+  - +.ampcode.com           # Amp（Sourcegraph）
+  - +.ampworkers.com
+  - +.cody.dev              # Cody（Sourcegraph）
+  - +.zed.dev               # Zed 编辑器
+  - +.eigent.ai
+  # ── 图像、视频、音乐 ──
+  - +.bfl.ai                # Black Forest Labs（FLUX）
+  - +.stability.ai
+  - +.ideogram.ai
+  - +.recraft.ai
+  - +.leonardo.ai
+  - +.civitai.com
+  - +.lumalabs.ai
+  - +.runwayml.com
+  - +.runway.com
+  - +.pika.art
+  - +.heygen.com
+  - +.synthesia.io
+  - +.descript.com
+  - +.udio.com
+  # ── 写作、办公 ──
+  - +.grammarly.com
+  - +.gamma.app
+  - +.otter.ai
+  # ── AI 搜索接口 ──
+  - +.exa.ai               # Exa
+  - +.parallel.ai          # Parallel
+  - +.tavily.com           # Tavily
+  - +.keenable.ai          # Keenable
+  - +.search.brave.com     # Brave 搜索 API
+  # ── AI 接口中转 ──
+  - +.boft.ai              # Bank of Token
+  # ── AI 中转站（续） ──
+  - +.kk666.best
+  - +.ciyuanapis.xyz
+  - +.0-0.pro
+  - +.text168.com
+  - +.bytecatcode.org
+  - +.lamclod.cn
+  - +.200t.cn
+  - +.cloudzone-api.cyou
+  - +.lingsiai.vip
+  - +.fumin.ai
+  - +.anylink.top
+  - +.youkies.space
+  - token.ip.cc
+  - ai.adbog.com
+  - +.jcode.one
+  - +.ssturing.xyz
+  - +.laolunsi.xyz
+  - api.edu9.us
+  - +.foxapi.chat
+  - +.4848478.xyz
+  - +.pqcode.one
+  - +.160219.xyz
+  - +.118.ink
+  - +.sparkapi.top
+  - +.1a1api.top
+  - +.0ait.com
+  - +.2000lab.cc
+  - +.1024hub.org
+  - +.1024x.ai
+  - +.21api.site
+  - +.3vw.net
+  - +.2936455.xyz
+  - +.shayulajiao.xyz
+  - +.yousebaby.com
+  - +.qilinapi.com
+  - +.longxiadev.store
+  - +.yapi.click
+  - +.kivocat.com
+  - +.catapi.chat
+  - +.cattoken.cc
+  - +.catsapi.com
+  - +.fuck.cat
+  - +.hancat.xyz
+  - +.ocat.run
+  - +.socheap.ai
+  - +.binarytaijiai.com
+  - +.viloze.com
+  # ── 中转站导航、比价 ──
+  - +.aicove.net
+  - +.cleanresolver.com
+  - +.aifreeapi.com
+  - +.hualabtech.com
+  # ── 编程工具、客户端、网关 ──
+  - +.ccswitch.io
+  - +.orca.dev
+  - +.aqbot.top
+  - +.newapi.ai
+  - +.router-for.me
+  - +.aionui.com
+  - +.skills-hub.ai
+  - +.opencat.app
+  - +.croli.net
+  - +.vantaclient.app
+  # ── 其他 AI 产品、社区 ──
+  - +.modal.com
+  - +.hyperbolic.xyz
+  - +.hyperbolic.ai
+  - +.replicateassets.com
+  - +.datarobot.com
+  - +.firecrawl.dev
+  - +.apify.com
+  - +.logicc.com
+  - +.kuliko.ai
+  - +.inkbox.ai
+  - +.ample.computer
+  - +.openrush.com
+  - +.opus.pro
+  - +.taskaid.ai
+  - +.supraise.com
+  - +.athletedata.health
+  - +.cursorai.art
+  # ── 广告追踪：Devin、Logicc 网页带的 ──
+  - +.unifyintent.com                            # 广告追踪，Devin
+  - +.cr-relay.com                               # 广告追踪，Devin
+  - +.trkn.us                                    # 广告追踪，Devin
+  - +.vibe.co                                    # 广告追踪，Devin
+  - +.lfeeder.com                                # 访客追踪，Logicc
+  - +.lf-discover.com                            # 访客追踪，Logicc
+  # ── AI 中转站（三） ──
+  - +.struggle.cloud
+  # ── AI 社区、中转站资源 ──
+  - +.thinkinai.xyz
+  - +.vibefriends.com
+  - +.wlai.vip

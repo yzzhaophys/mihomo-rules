@@ -1,0 +1,541 @@
+# 来源：自己维护
+# 条数：399
+payload:
+# 代理杂项：上游没有单独文件的零散海外网站
+  # ── 划词翻译 ──
+  - +.www.hcfy.ai
+  - +.trancy.org           # Trancy 双语字幕插件
+
+  # ── Mac 软件作者的个人站 ──
+  - +.qiuchenly.us.kg
+  - +.mac-qiuchenly.yltfspace.com
+  - +.xkji.com
+
+  # ── BlackBerry ──
+  - +.blackberry.com
+
+  # ── 油猴 Tampermonkey ──
+  - +.tampermonkey.net
+  - +.greasyfork.org       # Greasy Fork 脚本站（油猴脚本更新）
+  - favicon.yandex.net     # Yandex 网站图标接口，油猴脚本 AC-baidu 在用
+  - +.wedata.net           # AutoPagerize 规则库，油猴脚本在用
+
+  # ── Shottr 截图软件 ──
+  - shottr.cc               # 官网
+
+  # ── Chrono 下载管理器（Chrome 插件）──
+  - +.chronodownloader.net
+
+  # ── Icon Kitchen 图标生成网站 ──
+  - +.icon.kitchen
+
+  # ── RustDesk 远程控制 ──
+  - +.rustdesk.com
+
+  # ── Tuxera NTFS（Mac 读写 NTFS 软件）──
+  - +.tuxera.com
+
+  # ── 代理客户端 ──
+  - +.clash.md             # Clash for Apple 客户端官网
+  - +.nssurge.com          # Surge 官网
+  - +.clashmi.app          # Clash Mi 客户端（含它的加密 DNS）
+  # Clash Meta 类 App（com.novexura.clashmeta）的后台轮换域名，一次连几十个
+  - +.cluxgate.com
+  - +.drixgate.com
+  - +.druvlink.com
+  - +.grevlink.com
+  - +.kruvgate.com
+  - +.kruxnode.com
+  - +.norxgate.com
+  - +.pelirajuw.com
+  - +.praxgate.com
+  - +.rimuceyus.com
+  - +.rubujafak.com
+  - +.volxnet.com
+  - +.wufehorag.com
+  - +.zelvnet.com
+  - +.lidewuf.com
+
+  # ── 博客 ──
+  - +.wildprobe.com        # 野生网管 网络博客
+
+  # ── Little Snitch（Mac 防火墙）──
+  - +.obdev.at             # 软件更新、地区数据
+
+  # ── 密码泄露查询 ──
+  - api.pwnedpasswords.com # Have I Been Pwned；通用第三方服务（海外），目前只见 Bitwarden 调用
+
+  # ── eSIM 运营商服务 ──
+  - cel.prod.ondemandconnectivity.com  # 爱立信 eSIM 开通服务，iPhone 系统调用
+
+  # ── giffgaff（英国手机卡 App 和网站）──
+  - +.giffgaff.com
+  - +.intercomcdn.eu                   # Intercom 欧洲站（在线客服）
+  - +.intercomassets.eu
+  - +.decibelinsight.net               # Decibel 网页行为分析
+  - +.dynamicyield.com                 # Dynamic Yield 个性化推荐
+  - +.siteintercept.qualtrics.com      # Qualtrics 问卷弹窗
+  - +.maze.co                          # Maze 用户调研
+  - o2129.ingest.sentry.io             # 报错上报
+
+  # ── 维基百科 ──
+  - +.wikipedia.org
+  - +.wikimedia.org
+  - +.wmlabs.net           # Wikimedia 头像服务
+
+  # ── F6S 软件评测、优惠站 ──
+  - +.f6s.com
+
+  # ── 礼品卡网站 ──
+  - +.opentherank.com      # 礼品卡比价
+  - +.turgame.com          # Turgame（土耳其）
+  - +.bitrefill.com        # Bitrefill（加密货币买礼品卡）
+  - +.turdigital.com       # Turdigital（土耳其）
+  - +.oyunfor.com          # Oyunfor（土耳其）
+  - +.pockyt.io            # Pockyt
+  - +.yuansfer.com         # Pockyt 原名 Yuansfer，跨境支付
+  - assets.tillo.io        # Tillo 礼品卡平台；通用第三方服务（海外），目前只见 Pockyt 调用
+  - widget.trustpilot.com  # Trustpilot 评价插件；通用第三方服务（海外），目前只见 Turgame 调用
+  - cdn.gtranslate.net     # GTranslate 网页翻译插件；通用第三方服务（海外），目前只见 Turgame 调用
+
+  # ── Parallels Desktop（虚拟机软件：登录、更新）──
+  - +.parallels.com
+
+  # ── Affinity（Canva 旗下设计软件：登录、更新、配置）──
+  - +.affinity.studio
+  - +.affin.co
+  - +.serif.com
+  - +.serifservices.com
+  - +.seriflabs.com
+  - +.canva.com
+
+  # ── NicNames 域名注册商（营销邮件）──
+  - +.nicnames.com
+  - cdn96615.cdn.mn        # 邮件图片（CDN.MN 图片加速，NicNames 旗下）
+  - +.dm.ua                # 邮件里连的地址
+
+  # ── 零散海外网站 ──
+  - +.zoom.us              # Zoom
+  - +.signal.org           # Signal
+  - +.medium.com           # Medium
+  - +.quora.com            # Quora
+  - +.producthunt.com      # Product Hunt
+  - +.crunchyroll.com      # Crunchyroll
+  - +.kali.download        # Kali Linux 下载
+  - +.pixpix.com
+  - play.liyue.io
+  - +.runaway.rip
+  - s.cfn.pp.ua
+
+  # ── Mac 软件站 ──
+  - +.macked.app
+  - +.macked.site
+  - +.macupdate.com
+  - +.appstorrent.ru
+  - +.kkmac.com
+  - +.mac-gm.com           # 国内站，服务器在香港
+  - +.twmac.cc
+  - +.maccy.app            # Maccy 剪贴板
+  - +.clipy-app.com        # Clipy 剪贴板
+  - +.hammerspoon.org
+  - +.mac-stats.com        # Stats 状态栏监控
+  - +.statspace.app
+  - +.macstories.net       # Mac 资讯
+  - +.coreldraw.app        # CorelDRAW 云服务
+  - +.corelstore.com       # CorelDRAW 商店
+
+  # ── 遥控搭子（蓝牙遥控器做语音输入键）──
+  - +.zfdang.com
+
+  # ── Last.fm 听歌记录 ──
+  - +.audioscrobbler.com
+  - +.musicbrainz.org
+
+  # ── 零散海外网站（续）──
+  - +.llmbenchmark.ai
+  - +.llmleaderboard.com
+  - +.mlq.ai
+  - +.theopenweights.com
+  - +.upcurrent.dev
+  - +.acecloud.ai
+  - +.tbench.ai
+  - +.harborframework.com
+  - +.svgl.app
+  - +.ishares.com          # iShares（贝莱德 ETF）
+  - +.bls.gov              # 美国劳工统计局
+  - +.bea.gov              # 美国经济分析局
+  - +.federalreserve.gov   # 美联储
+  - +.trumpcard.gov
+  - +.yandex.com           # Yandex
+  - +.yandex.ru
+  - +.yastatic.net
+  - +.dr.yandex.net
+  - +.egress.yandex.net
+  - +.s3.yandex.net
+  - +.cdn.yandex.net
+  - +.vocus.cc
+  - +.http.cat
+  - +.ifreesite.com
+  - +.addus.info
+  - +.luchibb.com
+  - +.luchibb.cc
+  - +.16688.store
+  - +.orimg.com
+  - +.priceai.cc
+  - +.amontlabs.com
+  - +.boomboom.nyc.mn
+  - +.f1shyu.com
+  - +.cirg.org
+  - +.yahooapis.jp
+  - +.dv.tech
+
+  # ── PopClip（Mac 划词工具）──
+  - +.popclip.app
+  - +.pilotmoon.com
+
+  # ── Typeface（Mac 字体管理）──
+  - +.typefaceapp.com
+
+  # ── NuPhy 键盘驱动 ──
+  - +.nuphy.io             # NuPhy 官网
+  - +.nuphy.com
+  - nuphy-store.myshopify.com   # NuPhy 官方商店
+
+  # ── AirDroid ──
+  - +.airdroid.com
+
+  # ── 字体站（下载站、字库厂商）──
+  - +.mostfont.com
+  - +.fontpark.net
+  - +.fontpark.com
+  - +.freefonts.top
+  - +.yofont.com
+  - +.zhaozi.org
+  - +.cnprint.org
+  - +.zmthome.com
+  - +.moxiangfont.com      # 墨香字体（国内站，服务器在香港）
+  - +.myfonts.com
+  - +.monotype.com
+  - +.monotype.com.hk
+  - hiragino.screen.co.jp  # 冬青黑体（SCREEN）
+  - +.screen-hiragino.jp
+  - +.dynacw.com.tw        # 华康字体
+  - +.dynacw.com.hk
+  - +.commercialtype.com
+  - +.typography.com
+  - +.typotheque.com
+  - +.dutchtypelibrary.nl
+  - +.emigre.com
+  - +.orangeitalic.com
+  - +.letterror.com
+  - +.klingspor-museum.de
+  - +.velvetyne.fr
+  - +.rsms.me              # Inter 字体
+  - +.idfont.jp
+  - +.freejapanesefont.com
+  - +.jiyu-kobo.co.jp      # 字游工房
+  - +.takwolf.com          # 方舟像素字体
+  - +.sandollcloud.com     # Sandoll（韩文字体）
+  - +.cns11643.gov.tw      # 全字库
+
+  # ── 网盘搜索、软件下载 ──
+  - +.pansou.app
+  - +.haisou.cc
+  - +.haisou.win
+
+  # ── iOS 越狱、装机工具（海外）──
+  - +.twoyi.app
+  - +.twoyi.ai
+  - +.uptodown.com
+  - +.utdstc.com           # Uptodown 静态资源
+  - +.palera.in            # palera1n 越狱
+  - +.apdoilaan.work       # iosdump
+  - +.bilin.eu.org
+  - +.ssm.codes
+  - +.meowing.de           # cobalt 视频下载
+  - +.patriick.dev         # cobalt 视频下载
+
+  # ── Nektony（Mac 工具软件）──
+  - +.nektony.com
+
+  # ── 影视站（盗版片源，从论坛帖子点开）──
+  - +.libvio.host
+  - +.libvio.pw
+  - +.libvio.fun
+  - +.libvio.to
+  - +.libviohd.com
+  - +.libviobd.com
+  - +.libfabu.com          # libvio 发布页
+  - +.libviofabu.com
+  - +.zhuiju.me
+  - +.kankanya.me
+  - +.dytt-tupian.com      # 电影天堂图片
+  - tv.qingyue.de
+  - +.doubanic.com         # 影视站用的豆瓣海报镜像
+  - +.slcache.com          # 影视站图片
+
+  # ── Paolu Emby 影音服 ──
+  - +.paoluma.de
+  - cdn.qdz1.top
+
+  # ── 零散海外网站（三）──
+  - +.device.report        # 电子产品说明书、认证资料站
+  - +.osirisai.live        # OSIRIS 实时情报地图
+  - +.usgs.gov             # 美国地质调查局（地震信息）
+  - +.river.go.jp          # 日本河川监控
+  - +.claude.md
+  - yegs.ye.gs             # 免费二级域名上的个人站
+
+  # ── PikPak 网盘 ──
+  - +.mypikpak.com
+  - +.pikpak.io
+
+  # ── 卡网 ──
+  - +.openprice.cc
+
+  # ── iOS 签名工具 ──
+  - +.sign.lc
+  - +.0x0x0.cc.cd          # 跟 sign.lc 同时出现
+
+  # ── Kick 直播 ──
+  - +.kick.com
+
+  # ── 卡网、账号商店 ──
+  - +.uu.delivery
+  - +.bzstnw.com           # uu.delivery 页面的图片、脚本（以下同）
+  - +.data-2219.com
+  - +.readthedoc.net
+  - +.gmail6666.com
+  - +.xuyaoyanjiu.com
+  - +.xuyaoyanjiu.top
+  - +.likayi.com
+  - +.maitg.com
+  - +.888866.xyz
+  - +.whiteaishop.com
+  - +.eo.mk
+  - +.kavip.com
+  - +.vpayfast.com
+  - +.lempay.com
+  - +.oushu.vip
+  - +.shuita.xyz
+
+  # ── 接码、临时邮箱 ──
+  - +.sms-man.com
+  - +.5sim.net
+  - +.hero-sms.com
+  - +.grizzlysms.com
+  - +.smsbower.app
+  - +.tempmail.lol
+
+  # ── eSIM 商店 ──
+  - +.esim.gg
+  - +.maiesim.top
+  - +.mesimgo.com
+  - +.esim.taipei
+
+  # ── 视频下载 ──
+  - +.dlpanda.com
+  - +.tubly.download
+  - +.emmmm.dev
+
+  # ── 图标、设计灵感 ──
+  - +.icon.museum
+  - +.recent.design
+  - +.dribbble.com
+  - +.eliasruiz.com
+  - +.emojipedia.org
+  - +.zobj.net
+  - +.emojitracker.com
+  - +.howbigismybrowser.com
+  - +.onemorethink.dev
+
+  # ── 字体站（续） ──
+  - +.momofont.com
+  - +.adcomputer.com.hk
+
+  # ── iOS 软件源、模拟器 ──
+  - +.getzeus.app
+  - +.altstore.io
+  - +.getutm.app
+  - +.ish.app
+  - +.aidoku.app
+  - +.taurine.app
+  - +.armsx2.net
+  - +.manicemu.site
+  - +.icube-emu.com
+  - +.geode-sdk.org
+  - +.pokemmo.com
+  - +.apolloreborn.app
+  - +.getrocketapp.io
+  - +.cercube.com
+  - +.omix4.one
+  - +.oatmealdome.me
+  - +.crystall1ne.dev
+  - +.untitledcharts.com
+  - +.mariocube.com
+
+  # ── 台湾网站 ──
+  - +.104.com.tw
+  - +.buy123.com.tw
+  - +.jkopay.com
+  - +.pxpay.com
+  - +.linebank.com.tw
+  - +.finlab.tw
+  - +.wantgoo.com
+  - +.stockfeel.com.tw
+  - +.pansci.asia
+  - +.citiesocial.com
+  - +.dcard.tw
+  - +.cht.com.tw
+  - +.chtapps.com
+  - +.hinet.net
+  - +.edu.tw
+  - +.gov.tw
+  - +.gs1.com.tw
+  - +.exptech.dev
+  - +.cake.me
+  - +.cakeresume.com
+  - +.uploads.tw
+
+  # ── 金融 ──
+  - +.revolut.com
+  - +.etoro.com
+
+  # ── 科技媒体 ──
+  - +.techradar.com
+  - +.futurecdn.net
+  - +.futureplc.com
+  - +.futureplc.engineering
+  - +.vanilla.tools
+  - +.theverge.com
+  - +.concert.io
+  - +.viafoura.co
+  - +.viafoura.net
+  - +.zephr.com
+  - +.ycombinator.com
+  - +.trendshift.io
+
+  # ── 浏览器插件 ──
+  - +.adblockplus.org
+  - +.getadblock.com
+  - +.eyeo.com
+  - +.speeddial2.com
+  - +.hoothin.com
+  - +.v2core.com
+
+  # ── 搜索、浏览器、DNS ──
+  - +.duckduckgo.com
+  - +.brave.com
+  - +.quad9.net
+
+  # ── 社交、内容商店 ──
+  - +.pinterest.com
+  - +.pinimg.com
+  - +.vk.com
+  - +.userapi.com
+  - +.fxtwitter.com
+  - +.gumroad.com
+  - +.gum.co
+  - +.booth.pm
+  - +.scribd.com
+  - +.iherb.com
+
+  # ── 网盘、图床 ──
+  - +.mediafire.com
+  - +.lain.la
+  - +.img.pub
+
+  # ── 桌面、手机软件官网 ──
+  - +.sayall.app
+  - +.monitorcontrol.app
+  - +.ferryremote.com
+  - +.platerelay.app
+  - +.argustask.com
+  - +.sftcdn.net
+  - +.avcdn.net
+
+  # ── giffgaff 营销邮件图片 ──
+  - giffgaffltd-mid-prod2-res.adobe-campaign.com
+
+  # ── 博客、资源站 ──
+  - +.masuit.com
+  - +.masuit.net
+  - +.ldqk.xyz
+  - +.haibode.com
+  - +.v2fy.com
+  - +.apphot.cc
+  - +.ct106.com
+  - +.ariadne.space
+  - +.mxkeey.com
+  - +.roughworks.ca
+  - +.jonesand.ai
+
+  # ── 零散海外网站（四） ──
+  - +.ababtools.com
+  - +.twaliray.com
+  - +.mimicland.click
+  - +.pointerpointer.com
+  - +.mefun.org
+  - +.toss.im
+
+  # ── 广告追踪：中华电信网页带的 ──
+  - +.taboola.com                                # 广告
+  - +.criteo.com                                 # 广告
+  - +.appier.net                                 # 广告
+  - +.ad2iction.com                              # 广告
+  - +.adgeek.net                                 # 广告
+  - +.aotter.net                                 # 广告
+  - +.aottercdn.com                              # 广告
+  - +.flvcdn.net                                 # 广告标签
+  - +.vm5apis.com                                # 广告
+  - +.ctolabperfstats.com                        # 广告统计
+
+  # ── 广告追踪：Kick、CorelDRAW 网页带的 ──
+  - +.cdndex.io                                  # 播放统计，Kick
+  - +.mouseflow.com                              # 访客录屏统计，CorelDRAW 商店
+
+  # ── 中文字体站（服务器在海外） ──
+  - +.ziku.net.cn
+  - +.ztxz.cc
+  - +.ztxz.org.cn
+
+  # ── Mac 软件站（续，服务器在海外） ──
+  - +.macwk.cn
+  - +.bjango.com
+  - +.codedrink.com
+
+  # ── 图床（服务器在海外） ──
+  - +.imgs.ovh
+  - +.ogmua.cn
+  - +.bmp.ovh
+
+  # ── 中文网站（服务器在海外） ──
+  - +.90dao.com
+  - +.chongbuluo.com
+  - +.wangchujiang.com
+  - +.qmsjmfb.com
+  - +.xdsucai.cn
+  - +.ziyuanhezi.cn
+  - +.oneplus.net
+
+  # ── 同一网站里服务器在海外的部分（其余在 cn-misc） ──
+  - senmuse.com
+  - www.senmuse.com
+  - api-hk.senmuse.com
+  - img.tujidu.com
+  - ibaidu.tujidu.com
+  - +.api.translate.zvo.cn
+  - res.zvo.cn
+  - v1.hitokoto.cn
+  - www.hitokoto.cn
+  - duoplus.net
+  - ourzhishi.top
+
+  # ── iOS 签名工具（续） ──
+  - +.hbbz.top
+
+  # ── 零散海外网站（五） ──
+  - +.delve.co
+
+  # ── ArcZip 解压软件 ──
+  - +.arczip.app

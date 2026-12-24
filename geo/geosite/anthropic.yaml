@@ -1,0 +1,85 @@
+# 来源：自己维护
+# 条数：53
+payload:
+  # ── 核心服务 ──
+  - +.anthropic.com            # Anthropic 主站核心
+  - +.claude.ai                # Claude 网页版入口
+  - +.claude.com               # Claude 备用域名
+  - +.clau.de                  # Claude 短域名（重定向）
+  - +.claudemcpclient.com      # Claude MCP 客户端通信
+  - +.claudemcpcontent.com
+  - +.claudeusercontent.com    # Claude 用户内容 / 附件
+
+  # ── CDN 和基础设施 ──
+  - +.cdn.anthropic.com                 # Anthropic CDN 资源
+  - +.anthropic.com.cdn.cloudflare.net  # Cloudflare CDN 节点
+  - +.servd-anthropic-website.b-cdn.net # BunnyCDN 静态资源
+  - claude-public-asset.s3-us-west-2.amazonaws.com  # Claude 公共素材（亚马逊 S3）
+
+  # ── Claude 用到的第三方服务 ──
+  - +.statsigapi.net           # 功能开关 / AB 测试
+  - +.intercom.io              # 在线客服
+  - +.intercomcdn.com
+  - +.intercomassets.com       # Intercom 静态资源
+  - +.siftscience.com          # Sift 风控；通用第三方服务（海外），目前只见 Claude 调用
+  - +.sift.com                 # Sift 风控；通用第三方服务（海外），目前只见 Claude 调用
+
+  # ── 认证与内容 ──
+  - +.anthropic.auth0.com      # OAuth 登录认证
+  - +.anthropic-com.ghost.io   # 博客 / CMS 内容
+
+  # ── 监控和数据上报 ──
+  - +.browser-intake-us5-datadoghq.com
+  - +.logs.us5.datadoghq.com
+  - +.datadog.pool.ntp.org     # Datadog SDK 的时间同步；通用第三方服务（海外），目前只见 Claude 调用
+
+  # ── KYC认证 ──
+  #- +.maps.googleapis.com	     # Google 地图与位置解析
+  
+  # ── NTP time ──          # Claude Code 在运行时，会暗中请求这些 NTP 服务器来校验你的真实系统时区 有需求请取消注释
+  #- +.pool.ntp.org         # 全球开源 NTP 池
+  #- +.time.windows.com     # Windows 系统默认
+  #- +.time.apple.com       # 苹果 macOS/iOS 默认
+  #- +.time.google.com      # 谷歌默认
+  #- +.time.cloudflare.com  # Cloudflare NTP
+  #- +.ntp.ubuntu.com       # Ubuntu 系统默认
+  #- +.time.nist.gov        # NIST 标准时间
+
+  # ── Claude 其他官方域名（上游 anthropic 有）──
+  - +.claude.site
+  - +.claude.app
+  - +.claude.dev
+  - +.claude.new
+  - +.claudepages.dev
+  - +.claudestudio.com
+  - +.claudeacademy.com
+  - +.antspace.dev
+  - +.chatbotclaude.com
+  - +.anthropic.team
+  - +.ant.dev
+  - servd-anthropic-website.b-cdn.net     # 官网 CDN
+  - o1158394.ingest.us.sentry.io          # Claude 自己的报错上报
+
+  # ── Anthropic 其他域名（解析到自己的网段）──
+  - +.sillylittleguy.org
+  - +.interface.feedback
+
+  # ── Bun（JS 运行时；Anthropic 收购） ──
+  - +.bun.sh
+  - +.bun.com
+
+  # ── Claude 连接器列表加载的各家图标（独立公司，目前只见 Claude 的 App 连；有自己分组的不放这里）──
+  - assets-developers.ringcentral.com        # RingCentral，企业云电话、会议
+  - netstorage.ringcentral.com               # 同上
+  - metricool.com                            # Metricool，社交媒体排期、数据
+  - www.pga.com                              # 美国职业高尔夫协会
+  - zohomcp-development.zohostratus.com      # Zoho，办公、客户管理软件
+  - agents.myclickfunnels.com                # ClickFunnels，营销建站
+  - downloads.buffer.com                     # Buffer，社交媒体排期
+  - padlet.net                               # Padlet，在线协作白板
+  - us-shard-b.filevineapp.com               # Filevine，律所案件管理
+  - mcp.pennylane.com                        # Pennylane，法国的财务软件
+  - qbo-connector.meridian.pilot.com         # Pilot，代理记账
+  - app.subtotal.com                         # Subtotal，零售购物数据
+  - partners.vidiq.com                       # vidIQ，YouTube 运营工具
+  - ask.cna.com.tw                           # 台湾中央社
