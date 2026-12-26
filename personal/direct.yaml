@@ -1,0 +1,5 @@
+# R-direct → DIRECT（Mihomo classical）
+# 仅填写可公开的规则。添加时将 payload: [] 改为 payload: 并在下方列出匹配条件。
+payload: []
+  # - DOMAIN-SUFFIX,example.com
+  # - IP-CIDR,192.0.2.0/24
