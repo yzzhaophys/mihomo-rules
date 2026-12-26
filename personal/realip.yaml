@@ -1,0 +1,3 @@
+# R-realip（Mihomo domain）仅用于 Fake-IP 豁免，不指定出口。
+payload:
+  - '+.yzznode.com'
