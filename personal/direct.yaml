@@ -1,6 +1,0 @@
-# R-direct → DIRECT（Mihomo classical）
-# 仅填写可公开的规则。域名规则同时用于 Fake-IP 豁免。
-payload:
-  # 自建 VPS 域名
-  - DOMAIN-SUFFIX,aitacoo.com
-  - DOMAIN-SUFFIX,yzznode.com
