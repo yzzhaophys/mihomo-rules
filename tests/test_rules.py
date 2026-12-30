@@ -5,11 +5,37 @@ import unittest
 from datetime import date, timedelta
 from pathlib import Path
 from unittest.mock import patch
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import archive
+import build
 import publish
 import upstream
+
+
+class BuildTests(unittest.TestCase):
+    def test_cn_ipv6_uses_final_cn_entries(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            upstream_dir = root / "upstream"
+            (upstream_dir / "geoip").mkdir(parents=True)
+            (root / "remove/geoip").mkdir(parents=True)
+            (root / "add/geoip").mkdir(parents=True)
+            (root / "sources.yaml").write_text(
+                "geoip:\n  cn: {fallback: true}\n  cn-ipv6: {fallback: true, ipv6-from: cn}\n"
+            )
+            (upstream_dir / "geoip/cn.list").write_text("192.0.2.0/24\n2001:db8:1::/48\n2001:db8:2::/48\n")
+            (root / "remove/geoip/cn.yaml").write_text("payload:\n  - 2001:db8:1::/48\n")
+            (root / "add/geoip/cn.yaml").write_text("payload:\n  - 2001:db8:3::/48\n")
+            output = root / "out"
+            args = ["build.py", "--root", str(root), "--upstream", str(upstream_dir), "--out", str(output)]
+            with patch.object(sys, "argv", args), patch.object(build, "LSRULES", {}):
+                build.main()
+            cn = yaml.safe_load((output / "geo/geoip/cn.yaml").read_text())["payload"]
+            ipv6 = yaml.safe_load((output / "geo/geoip/cn-ipv6.yaml").read_text())["payload"]
+            self.assertEqual(cn, ["192.0.2.0/24", "2001:db8:2::/48", "2001:db8:3::/48"])
+            self.assertEqual(ipv6, ["2001:db8:2::/48", "2001:db8:3::/48"])
 
 
 class ReleaseTests(unittest.TestCase):

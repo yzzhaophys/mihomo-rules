@@ -5,6 +5,7 @@
 线上：python3 scripts/build.py --out <输出目录> --prev <上一版 geo 目录> --mihomo <mihomo 程序>
 """
 import argparse, json, os, re, subprocess, sys, tempfile, urllib.request
+from ipaddress import ip_network
 from pathlib import Path
 import yaml
 
@@ -236,16 +237,27 @@ def main():
             (upstream / kind).mkdir()
             for name, s in spec.items():
                 src, tree = s.get("from", name), "geo-lite" if s.get("lite") else "geo"
-                if not s.get("own") and "url" not in s and not (upstream / kind / f"{src}.list").exists():
-                    download(UPSTREAM_URL.format(tree=tree, kind=kind, name=src), upstream / kind / f"{src}.list")
+                target = upstream / kind / f"{src}.list"
+                if not s.get("own") and "url" not in s and "ipv6-from" not in s and not target.exists():
+                    download(UPSTREAM_URL.format(tree=tree, kind=kind, name=src), target)
 
     errors = []
     for kind, spec in sources.items():
         spec = {n: s or {} for n, s in spec.items()}
         b = Builder(a.root, upstream, kind, spec)
-        order = b.normal + [n for n in spec if n not in b.normal and "url" not in spec[n]]
+        order = b.normal + [
+            n for n, s in spec.items() if n not in b.normal and "url" not in s and "ipv6-from" not in s
+        ]
         results = {n: b.build(n) for n in order}
         drop_upstream_overlap(kind, results, spec)
+        for name, s in spec.items():
+            if "ipv6-from" in s:
+                src = s["ipv6-from"]
+                entries = [e for e in results[src]["entries"] if ip_network(e, strict=False).version == 6]
+                if not entries:
+                    fail(f"{kind}/{name}：{src} 没有 IPv6 网段")
+                results[name] = {"entries": entries, "ours": set(), "source": f"{src} 的 IPv6 网段",
+                                 "body": [f"  - {e}" for e in entries]}
         outdir = a.out / "geo" / kind
         outdir.mkdir(parents=True, exist_ok=True)
 

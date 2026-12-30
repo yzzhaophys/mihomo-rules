@@ -236,3 +236,4 @@ geoip:
   wechat: {own: true}
   jingdongcloud: {own: true}
   cn: {fallback: true}
+  cn-ipv6: {fallback: true, ipv6-from: cn}
