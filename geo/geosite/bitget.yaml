@@ -1,0 +1,61 @@
+# 来源：自己维护
+# 条数：52
+payload:
+  - +.abcdstable.com
+  - +.bgstatic.com
+  - +.bitget.com
+  - +.bitgetapp.com
+  - +.bitgetapps.com
+  - +.bitgetimg.com
+  - +.bitgettr.com
+  - +.bjxnyj.com
+  - +.gdrichem.com
+  - +.gm816.com
+  - +.gurenla.com
+  - +.hdmune.cn
+  - +.megacheck.net
+  - +.megacheck.vip
+  - +.nlviwq.cn
+  - +.noxiaohao.com
+  - +.sbxgh.top
+  - +.zysh.xyz
+  - +.bitkeep.app
+  - +.bitkeep.asia
+  - +.bitkeep.biz
+  - +.bitkeep.com
+  - +.bitkeep.fun
+  - +.bitkeep.life
+  - +.bitkeep.top
+  - +.bitkeep.vip
+  - +.bitapi.vip
+  - +.bwb.global
+  - +.bwb.online
+  - +.chainnear.com
+  - +.jjdsn.vip
+  - +.ljhsnzpc.com
+  - +.lymryy.com
+  - +.wwmxd.fun
+  - +.wwmxd.org
+  - +.wwmxd.shop
+  - +.eidtokencloud.com
+  - +.krbitget.com
+  - +.jjdsn.site
+  - +.fluvenkarthon.info
+  - +.quorbentaxil.cc
+  - +.brindovaxel.online
+
+  # ── Bitget App 用到的第三方服务──
+  - +.airbrake.io                  # Airbrake 报错上报；通用第三方服务（海外），目前只见 Bitget 调用
+
+  # ── Bitget 钱包的备用域名（随机名字，来自 iPhone App 隐私报告）──
+  - +.drexaphongil.io
+  - +.klorvenathix.pro
+  - +.vrenthaliox.site
+  - +.zaltrimondex.xyz
+  - +.zephrondaquil.co
+  - +.bgw.live
+  - +.bgw.world
+  - +.bitgetwallet.io            # 钱包统计上报
+
+  # ── Bitget 卡 ──
+  - +.marqeta.com                 # Marqeta 发卡服务商；通用第三方服务（海外），目前只见 Bitget 调用

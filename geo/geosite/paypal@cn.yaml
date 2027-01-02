@@ -1,0 +1,18 @@
+# 来源：上游 paypal@cn + 补充
+# 条数：13
+payload:
+  # ── 上游 paypal@cn ──
+  - +.anfutong.cn
+  - +.anfutong.com.cn
+  - +.beibao.cn
+  - +.beibao.com.cn
+  - +.paypal.com.cn
+  - +.paypal.net.cn
+  - +.paypal.org.cn
+  - +.paypalcommunity.cn
+  - +.paypalhere.cn
+  - +.paypalhere.com.cn
+  - +.xn--bnq297cix3a.cn
+  - +.xoom.net.cn
+  # ── PayPal 中国官网 ──
+  - +.paypal.cn

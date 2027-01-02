@@ -1,0 +1,8 @@
+# 来源：自己维护
+# 条数：3
+payload:
+  - +.tradingview.com
+  - o981304.ingest.sentry.io           # 崩溃上报
+
+  # ── TradingView 用到的第三方服务 ──
+  - +.checkout.com                # Checkout.com 支付、风控；通用第三方服务（海外），目前只见 TradingView 调用

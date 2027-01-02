@@ -1,0 +1,16 @@
+# 来源：上游 notion + 补充
+# 条数：10
+payload:
+  # ── 上游 notion ──
+  - +.notion-static.com
+  - +.notion-status.com
+  - +.notion.com
+  - +.notion.new
+  - +.notion.site
+  - +.notion.so
+  - +.notionusercontent.com
+  # ── 日志上报（Splunk 的 Notion 专属地址）──
+  - http-inputs-notion.splunkcloud.com
+  # ── Notion 调用的第三方服务 ──
+  - o324374.ingest.sentry.io
+  - +.gist.build

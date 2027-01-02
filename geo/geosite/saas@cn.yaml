@@ -1,0 +1,16 @@
+# 来源：自己维护
+# 条数：5
+payload:
+# 国内通用第三方服务：多个 App 共用的 SDK、SaaS 接口
+  # ── MobTech（分享、一键登录）──
+  - +.api.share.mob.com                    # ShareSDK 分享
+  - +.zztfly.com                           # 秒验（一键登录）
+
+  # ── DCloud（uni-app 框架）──
+  - +.dcloud.net.cn
+
+  # ── 网易易盾（设备风控）──
+  - +.turingfraud.net
+
+  # ── 51.la（网站统计）──
+  - +.51.la

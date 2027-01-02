@@ -1,0 +1,23 @@
+# 来源：上游 oracle
+# 条数：19
+payload:
+  # ── 上游 oracle ──
+  - +.addthis.com
+  - +.addthiscdn.com
+  - +.addthisedge.com
+  - +.ateam-oracle.com
+  - +.bronto.com
+  - +.covid19-rx.org
+  - +.covid19rx.org
+  - +.custhelp.com
+  - +.java
+  - +.java.com
+  - +.java.net
+  - +.oracle
+  - +.oracle.com
+  - +.oraclecloud.com
+  - +.oraclefoundation.org
+  - +.oracleimg.com
+  - +.oracleinfinity.io
+  - +.sun.com
+  - +.virtualbox.org

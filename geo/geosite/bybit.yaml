@@ -1,0 +1,47 @@
+# 来源：上游 bybit + 补充
+# 条数：40
+payload:
+  # ── 上游 bybit ──
+  - +.byabcde.com
+  - +.byapis.com
+  - +.byapps.net
+  - +.bybdc6.com
+  - +.bybit-global.com
+  - +.bybit.biz
+  - +.bybit.cloud
+  - +.bybit.com
+  - +.bybit.eu
+  - +.bybit.kz
+  - +.bybit.org
+  - +.bybitglobal.com
+  - +.bycbe.com
+  - +.bycsi.com
+  - +.byd3c3.com
+  - +.bymj.io
+  - +.bytick.com
+  - +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
+  - +.ffe390afd658c19dcbf707e0597b846d.de
+  - +.wsot2022.com
+  - bybit-exchange.github.io
+  - bybit.ada.support
+  - +.bybit-aws.com
+  - +.bybitgeorgia.ge
+  - +.jbybit.com
+  - +.byabcd.com
+  - +.bynbc.com
+  - +.niubit.io
+  - +.bybit-exchange.github.io
+  - +.bybit.ada.support                   # 客服
+  # ── 腾讯云 IM（客服、P2P 聊天）──
+  - 20007249l4s.my-imcloud.com            # Bybit 专用的 IM 入口（20007249 是 Bybit 的应用编号）
+  - shortsgp.im.qcloud.com                # 腾讯云 IM 新加坡公共入口；通用第三方服务（国内），目前只见 Bybit 调用
+  # ── 镜像域名 ──
+  - +.g9904216750.co
+  # ── Bybit App 用到的第三方服务──
+  - +.herokuapp.com                      # Heroku 应用托管；通用第三方服务（海外），目前只见 Bybit 调用
+  - +.website-files.com                  # Webflow 网站静态资源；通用第三方服务（海外），目前只见 Bybit 调用
+  - images.contentstack.io                 # Contentstack 内容平台，App 里的活动图片；通用第三方服务（海外），目前只见 Bybit 调用
+  - www.turingfraud.net                    # 网易易盾设备风控；通用第三方服务（国内），目前只见 Bybit 调用
+  - s3.ap-southeast-1.amazonaws.com       # 亚马逊 S3 新加坡公共入口；通用第三方服务（海外），目前只见 Bybit 调用
+  - allocproxylist-prod.callback-api.io    # App 分配接入线路
+  - d1znqpii6yeci9.cloudfront.net          # Bybit 专属 CloudFront

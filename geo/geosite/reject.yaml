@@ -1,0 +1,115 @@
+# 来源：自己维护
+# 条数：65
+payload:
+  # ── HTX ──
+  - temp.htx.com.lv
+  - temp.bbagl.com
+  - temp.htx.com.do
+  - temp.aglmt.com
+  - temp.htx.com.am
+  - huobi.com.bo
+  - quotation-linear-swap-new-notification.l10n-dm.apru88.com  # 合约/期权行情推送
+  - swap-trade-new-notification.l10n-dm.apru88.com             # 交易通知
+  - contract-trade-new-notification.l10n-dm.apru88.com         # 合约交易通知
+  - v5-user-data-push.l10n-dm.apru88.com                       # V5 API 用户数据推送
+  - contract-trade-new-notification.l10n-dm.88maru.com
+  - swap-trade-new-notification.l10n-dm.88maru.com
+  - l10n-dm.88maru.com
+
+  # ── 美团 ──
+  - +.al-log.d.meituan.net               # 美团日志上报
+  - +.metrics-picture.d.meituan.net
+  - +.maplocatesdksnapshot.d.meituan.net # 美团地图定位 SDK 抓拍
+  - +.route-stats.d.meituan.net          # 美团路由统计
+
+  # ── 京东 ──
+  - +.jddebug.com                     # 京东调试与日志收集
+  - speedv6.m.jd.com                  # 京东 IPv6 测速/调度
+
+  # ── 数据遥测 ──
+  - +.app-measurement.com             # Google Firebase 统计/数据分析
+  - +.dc-telemetry.net                # 数据遥测 (Telemetry) 收集
+  - +.g.cn.miaozhen.com               # 秒针系统 (国内常见广告监测平台)
+  - +.posthog.itoytoy.com             # PostHog 用户行为分析
+
+  # ── 字节跳动 ──
+  - +.is.snssdk.com                   # 字节跳动 (巨量引擎) 统计/追踪
+  - +.is.snssdk.com.queniukw.com      # 同上，七牛 CDN 上的别名
+  - lf-leads-fe-scm.bytecdn.com       # 字节跳动 CDN 静态资源
+  - pull-flv-l1.ixigua.com            # 西瓜视频 FLV 视频流拉取节点
+
+  # ── 华数 ──
+  - api.xsj.wasu.tv                   # 华数 TV 接口
+
+  # ── 优酷 ──
+  - sealine.youku.com                 # 优酷视频调度/节点
+
+  # ── 国内 DoH ──
+  - +.ctydoh.cn                       # 国内 DoH 节点或追踪接口；子域名是随机乱码，抖音在连
+
+  # ── 海外校时服务器（美团 App 一打开就同时连这几个）──
+  - ntp.nasa.gov                      # NASA 的 NTP 时间同步服务器
+  - asia.pool.ntp.org
+  - hk.pool.ntp.org
+  - jp.pool.ntp.org
+  - sg.pool.ntp.org
+  - tw.pool.ntp.org
+
+  # ── 美团 App 直播用的谷歌 STUN（别的设备用的是 stun.l.google.com，不受影响）──
+  - stun3.l.google.com
+
+  # ── Infinity 新标签页 ──
+  - basic-static-server.infinitynewtab.com # Infinity 新标签页插件静态资源
+  - infinitynewtab.com                     # Infinity 官网
+  - ws.infinitynewtab.com                  # Infinity 同步/Websocket
+  - +.weatheroffer.com                     # Infinity（ExtFans）的天气、推荐接口
+
+  # ── OneNav ──
+  - +.onenav.h06i.com                      # OneNav 导航/书签管理工具
+
+  # ── Firefox STUN ──
+  - stun.services.mozilla.com
+
+  # ── 高通 ──
+  - qualcomm.cn                            # 高通中国官网 IP测试在用
+
+  # ── voipstunt ──
+  - +.stun.voipstunt.com                   # 欧洲 VoIP 电话服务商
+
+  # ── 插件迷 ──
+  - weather-api.extfans.com
+
+  # ── Apple ──
+  - fides-pol.apple.com                   # 未知测试中
+  - hi.frcoal                             # ios更新屏蔽 不存在的顶级域名
+  - test.tunnel.com
+  - websitereview.corp.apple.com          # Safari 欺诈网站检测内部域名，.corp 段为 Apple 内网，外部 DNS 无法解析，可直接拒绝
+  - +.wangtuo.01.xxx
+
+  # ── CorelDRAW ──
+  - +.corel.com                       # CorelDRAW 更新助手（CUH）的消息、更新检查
+
+  # ── 被投毒的公共脚本 ──
+  - +.polyfill.io                     # 2024 年域名易主后投放过恶意代码
+
+  # ── 360 广告 ──
+  - +.mediav.com
+
+  # ── 广告追踪 ──
+  - +.stackadapt.com
+  - +.qvdt3feo.com
+
+  # ── 网页广告跳转 ──
+  - +.netamerro.com
+  - +.toplakehorizon.com
+  - +.popin.cc
+  - +.mostanswer.com
+
+  # ── 360 广告（续）──
+  - +.union.360.cn
+
+  # ── MuMu 模拟器发出的乱码域名 ──
+  - bbbbbbbbbbbbbbbbbb
+  - bbbbbbbbbbbbbbbbbbbb
+  - cccccccccccccccccc
+  - cccccccccccccccccccc

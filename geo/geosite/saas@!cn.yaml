@@ -1,0 +1,223 @@
+# 来源：自己维护
+# 条数：116
+payload:
+# 海外通用第三方服务：多个 App 共用的 SDK、SaaS 接口
+  # ── Sentry（报错上报，公共入口）──
+  - ingest.sentry.io                       # 不带客户编号的公共入口；带编号的各归各家
+  - sentry.io                              # 只收主域本身
+
+  # ── Segment（数据统计，Twilio 旗下）──
+  - +.segment.io
+
+  # ── Datadog（运行监控，公共入口）──
+  - browser-intake-datadoghq.com           # 不带客户区域的公共入口；带专属地址的各归各家
+
+  # ── RevenueCat（订阅、内购管理）──
+  - +.revenuecat.com
+  - +.rc-backup.com                        # RevenueCat 备用接口域名
+
+  # ── OneTrust（隐私同意管理）──
+  - +.cookielaw.org                        # Cookie 同意弹窗 CDN
+  - +.onetrust.com
+  - +.onetrust.io                          # 同意数据上报
+
+  # ── tawk.to（网页在线客服）──
+  - +.tawk.to
+
+  # ── Bugsnag（报错、性能上报，SmartBear）──
+  - +.bugsnag.com
+
+  # ── Branch（深度链接）──
+  - +.branch.io
+
+  # ── Sprig（用户调研、问卷）──
+  - +.sprig.com
+
+  # ── 公共前端 CDN ──
+  - +.jsdelivr.net                         # jsDelivr
+  - +.unpkg.com                            # unpkg（npm 包 CDN）；mihomo 网页面板的字体从这里加载
+
+  # ── 公共图床（论坛、网页贴图常用）──
+  - +.postimg.cc                           # Postimages
+  - +.iili.io                              # Freeimage.host
+  - +.vgy.me
+  - +.ax1x.com                             # 路过图床
+  - +.sm.ms                                # SM.MS
+  - +.loli.net                             # SM.MS 图片地址
+
+  # ── SendGrid（邮件链接跳转、图片，Twilio）──
+  - +.sendgrid.net
+
+  # ── Oracle Eloqua（营销邮件图片）──
+  - +.en25.com
+
+  # ── Customer.io（营销邮件链接跳转、图片）──
+  - +.customeriomail.com
+
+  # ── Mailchimp（营销邮件链接跳转、图片，Intuit）──
+  - +.list-manage.com
+  - +.mcusercontent.com
+  - cdn-images.mailchimp.com
+
+  # ── 其他营销邮件服务（链接跳转、图片）──
+  - library.iterable.com                   # Iterable 邮件图片
+  - +.k-trk.com                            # Klaviyo 链接跳转
+  - tracking.inflection.io                 # Inflection 链接跳转
+  - +.sendibt2.com                         # Brevo 链接跳转
+
+  # ── Gravatar（通用头像，Automattic）──
+  - +.gravatar.com
+
+  # ── WordPress 公共资源（Automattic）──
+  - s.w.org                                # 表情图片等
+
+  # ── Contentful（网站内容管理的图片 CDN）──
+  - +.ctfassets.net                        # OpenAI 网页、X 在用
+
+  # ── HubSpot（营销表单、统计）──
+  - +.hubspot.com
+  - +.hs-scripts.com
+  - +.hsforms.com
+  - +.hsforms.net
+  - +.hubapi.com
+  - +.hs-analytics.net
+  - +.hs-banner.com
+  - +.hsadspixel.net
+  - +.hscollectedforms.net
+
+  # ── Mandrill（Mailchimp 发信）──
+  - +.mandrillapp.com
+
+  # ── Crisp（网页在线客服）──
+  - +.crisp.chat
+
+  # ── Shopify（网店平台）──
+  - +.shopify.com
+
+  # ── Peraichi（日本建站平台）──
+  - +.peraichi.com
+
+  # ── FONTPLUS（日本网页字体）──
+  - +.fontplus.jp
+
+  # ── WorkOS（登录）──
+  - +.workos.com
+
+  # ── Pylon（网页在线客服）──
+  - +.usepylon.com
+
+  # ── Orb（计费）──
+  - +.withorb.com
+
+  # ── imgix（图片 CDN）──
+  - +.imgix.net
+
+  # ── visitors.now（访客统计）──
+  - +.visitors.now
+
+  # ── AddToAny（网页分享按钮）──
+  - +.addtoany.com
+
+  # ── Mapbox（地图）──
+  - +.mapbox.com
+
+  # ── EMQX 云（消息推送）──
+  - +.emqxsl.com
+
+  # ── Frankfurter（汇率接口）──
+  - +.frankfurter.dev
+
+  # ── Healthchecks（定时任务监控）──
+  - +.healthchecks.io
+
+  # ── Pusher（网页实时推送）──
+  - +.pusher.com
+
+  # ── Shopify 商店插件 ──
+  - +.klaviyo.com          # Klaviyo 营销邮件、弹窗
+  - +.okendo.io            # Okendo 商品评价
+  - +.shgcdn.com           # Shogun 店铺页面图片
+  - +.uppromote.com        # UpPromote 联盟推广
+  - +.nitropay.com         # NitroPay 广告变现
+
+  # ── Esri 地图 ──
+  - +.arcgisonline.com     # ArcGIS 地图底图
+
+  # ── Clerk（登录，头像图片）──
+  - img.clerk.com          # T3 Code、DeepRelay 在用
+
+  # ── RevenueCat 备用服务器 ──
+  - +.8-lives-cat.io
+
+  # ── 营销邮件服务（续） ──
+  - +.pstmrk.it
+  - +.braze-images.com
+  - +.vialoops.com
+  - +.stripocdn.email
+  - +.customer.io
+  - +.chimpstatic.com
+
+  # ── 网页隐私同意弹窗 ──
+  - +.transcend.io
+  - +.axept.io
+  - +.axeptio.tech
+  - +.privacy-mgmt.com
+  - +.privacy-center.org
+  - +.gatekeeperconsent.com
+  - +.clickiocmp.com
+
+  # ── 网页在线客服（续） ──
+  - +.helpscout.net
+  - +.qualified.com
+  - +.o11.tech
+  - +.bowerdesk.com
+
+  # ── 网页视频播放 ──
+  - +.jwplayer.com
+  - +.jwplatform.com
+  - +.litix.io
+  - +.zencdn.net
+  - +.datazoom.io
+
+  # ── Bunny CDN ──
+  - +.bunny.net
+  - +.b-cdn.net
+  - +.mediadelivery.net
+
+  # ── 网站图片、文件 ──
+  - +.shopifycdn.com
+  - +.datocms-assets.com
+  - +.githack.com
+  - +.ghbtns.com
+
+  # ── 登录、后端服务 ──
+  - +.auth0.com
+  - +.supabase.co
+  - +.privy.io
+  - +.back4app.com
+  - +.algolia.net
+  - +.axiom.co
+  - +.stspg-customer.com
+  - +.datadoghq-browser-agent.com
+  - +.profitwell.com
+
+  # ── 公共接口：天气、汇率、图标 ──
+  - +.open-meteo.com
+  - +.er-api.com
+  - +.frankfurter.app
+  - +.corsproxy.io
+  - +.favicone.com
+  - +.flagcdn.com
+
+  # ── 短链接 ──
+  - +.tinyurl.com
+
+  # ── 短链接、网站托管 ──
+  - +.dubcdn.com
+  - +.nsvcs.net
+
+  # ── SaleSmartly（网页在线客服） ──
+  - +.salesmartly.com
+
+  # ── 网易七鱼国际版（网页在线客服，服务器在新加坡） ──
+  - +.aiconn.com
